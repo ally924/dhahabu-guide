@@ -1,0 +1,3083 @@
+{
+  "schema": 2,
+  "status": "published",
+  "translationStatus": {
+    "en": "source",
+    "sw": "needs-review",
+    "it": "needs-review",
+    "de": "needs-review",
+    "fr": "needs-review",
+    "nl": "needs-review",
+    "ar": "needs-review",
+    "da": "needs-review"
+  },
+  "property": {
+    "name": "Dhahabu Village",
+    "hostedBy": "Duneside Hosts",
+    "heroPhoto": "img/welcome-beach.jpg",
+    "mapUrl": "",
+    "checkInTime": "12:00",
+    "checkOutTime": "11:00"
+  },
+  "hosts": [
+    {
+      "id": "host1",
+      "name": "Esther",
+      "bio": {
+        "en": "[Host bio – a few warm sentences about you. Add this in the edit screen.]",
+        "sw": "[Host bio – a few warm sentences about you. Add this in the edit screen.]",
+        "it": "[Host bio – a few warm sentences about you. Add this in the edit screen.]",
+        "de": "[Host bio – a few warm sentences about you. Add this in the edit screen.]",
+        "fr": "[Host bio – a few warm sentences about you. Add this in the edit screen.]",
+        "nl": "[Host bio – a few warm sentences about you. Add this in the edit screen.]",
+        "ar": "[Host bio – a few warm sentences about you. Add this in the edit screen.]",
+        "da": "[Host bio – a few warm sentences about you. Add this in the edit screen.]"
+      },
+      "photo": "",
+      "whatsapp": "0703 988 695",
+      "phone": "0703 988 695"
+    }
+  ],
+  "rules": {
+    "intro": {
+      "en": "Welcome to our quiet residential compound. Please respect your neighbours' peace and privacy. By staying here, you agree to these rules.",
+      "sw": "Karibu katika makazi yetu tulivu. Tafadhali heshimu utulivu na faragha ya majirani zako. Kwa kukaa hapa, unakubali sheria hizi.",
+      "it": "Benvenuti nel nostro tranquillo complesso residenziale. Vi preghiamo di rispettare la quiete e la privacy dei vicini. Soggiornando qui, accettate queste regole.",
+      "de": "Willkommen in unserer ruhigen Wohnanlage. Bitte respektieren Sie die Ruhe und Privatsphäre Ihrer Nachbarn. Mit Ihrem Aufenthalt erklären Sie sich mit diesen Regeln einverstanden.",
+      "fr": "Bienvenue dans notre résidence calme. Merci de respecter la tranquillité et l'intimité de vos voisins. En séjournant ici, vous acceptez ces règles.",
+      "nl": "Welkom op ons rustige woonterrein. Respecteer de rust en privacy van uw buren. Door hier te verblijven gaat u akkoord met deze regels.",
+      "ar": "مرحباً بكم في مجمّعنا السكني الهادئ. يُرجى احترام هدوء جيرانكم وخصوصيتهم. بإقامتكم هنا، فإنكم توافقون على هذه القواعد.",
+      "da": "Velkommen til vores rolige boligområde. Respekter venligst naboernes ro og privatliv. Ved at bo her accepterer I disse regler."
+    },
+    "keyRules": [
+      {
+        "en": "No parties, events, loud music, loud audio or shouting",
+        "sw": "Hakuna sherehe, matukio, muziki wa sauti kubwa, vifaa vya sauti kubwa wala kupiga kelele",
+        "it": "Vietati feste, eventi, musica alta, audio ad alto volume e urla",
+        "de": "Keine Partys, Veranstaltungen, laute Musik, laute Audiogeräte oder Geschrei",
+        "fr": "Pas de fêtes, d'événements, de musique forte, de son fort ni de cris",
+        "nl": "Geen feesten, evenementen, luide muziek, harde geluidsapparatuur of geschreeuw",
+        "ar": "لا حفلات ولا مناسبات ولا موسيقى صاخبة ولا أصوات عالية ولا صراخ",
+        "da": "Ingen fester, arrangementer, høj musik, højt lydanlæg eller råben"
+      },
+      {
+        "en": "Visitors and pets need host approval",
+        "sw": "Wageni wa kutembelea na wanyama vipenzi wanahitaji idhini ya mwenyeji",
+        "it": "Visitatori e animali domestici richiedono l'approvazione dell'host",
+        "de": "Besucher und Haustiere benötigen die Zustimmung des Gastgebers",
+        "fr": "Les visiteurs et les animaux doivent être approuvés par l'hôte",
+        "nl": "Bezoekers en huisdieren alleen met toestemming van de gastheer",
+        "ar": "يحتاج الزوار والحيوانات الأليفة إلى موافقة المضيف",
+        "da": "Besøgende og kæledyr kræver værtens godkendelse"
+      },
+      {
+        "en": "No pool lifeguard. Under-18s need adult supervision",
+        "sw": "Hakuna mlinzi wa bwawa. Walio chini ya miaka 18 wanahitaji usimamizi wa mtu mzima",
+        "it": "Nessun bagnino in piscina. I minori di 18 anni devono essere sorvegliati da un adulto",
+        "de": "Kein Bademeister am Pool. Unter 18-Jährige brauchen die Aufsicht eines Erwachsenen",
+        "fr": "Pas de maître-nageur à la piscine. Les moins de 18 ans doivent être surveillés par un adulte",
+        "nl": "Geen badmeester bij het zwembad. Kinderen onder 18 jaar onder toezicht van een volwassene",
+        "ar": "لا يوجد منقذ في المسبح. يحتاج من هم دون 18 عاماً إلى إشراف شخص بالغ",
+        "da": "Ingen livredder ved poolen. Personer under 18 år skal være under opsyn af en voksen"
+      },
+      {
+        "en": "No smoking indoors. No open flames, fires or barbecues",
+        "sw": "Usivute sigara ndani ya nyumba. Hakuna moto wa wazi, mioto wala nyama choma (barbecue)",
+        "it": "Vietato fumare all'interno. Vietati fiamme libere, fuochi e barbecue",
+        "de": "Rauchen in Innenräumen verboten. Kein offenes Feuer, keine Feuerstellen oder Grills",
+        "fr": "Interdiction de fumer à l'intérieur. Pas de flammes nues, de feux ni de barbecues",
+        "nl": "Niet roken binnen. Geen open vuur, vuren of barbecues",
+        "ar": "يُمنع التدخين في الداخل. لا لهب مكشوف ولا نيران ولا شواء",
+        "da": "Rygning forbudt indendørs. Ingen åben ild, bål eller grill"
+      },
+      {
+        "en": "Additional guests need approval",
+        "sw": "Wageni wa ziada wanahitaji idhini",
+        "it": "Eventuali ospiti aggiuntivi richiedono approvazione",
+        "de": "Zusätzliche Gäste benötigen eine Genehmigung",
+        "fr": "Les invités supplémentaires doivent être approuvés",
+        "nl": "Extra gasten alleen met toestemming",
+        "ar": "يحتاج الضيوف الإضافيون إلى موافقة",
+        "da": "Ekstra gæster kræver godkendelse"
+      }
+    ],
+    "cards": [
+      {
+        "id": "stay",
+        "icon": "key",
+        "title": {
+          "en": "Your stay",
+          "sw": "Kukaa kwako",
+          "it": "Il vostro soggiorno",
+          "de": "Ihr Aufenthalt",
+          "fr": "Votre séjour",
+          "nl": "Uw verblijf",
+          "ar": "إقامتك",
+          "da": "Jeres ophold"
+        },
+        "sections": [
+          {
+            "heading": {
+              "en": "Guests",
+              "sw": "Wageni",
+              "it": "Ospiti",
+              "de": "Gäste",
+              "fr": "Voyageurs",
+              "nl": "Gasten",
+              "ar": "الضيوف",
+              "da": "Gæster"
+            },
+            "items": [
+              {
+                "en": "2 bedroom: max 4 adults and 2 children",
+                "sw": "Vyumba 2 vya kulala: hadi watu wazima 4 na watoto 2",
+                "it": "2 camere da letto: massimo 4 adulti e 2 bambini",
+                "de": "2 Schlafzimmer: max. 4 Erwachsene und 2 Kinder",
+                "fr": "2 chambres : 4 adultes et 2 enfants maximum",
+                "nl": "2 slaapkamers: max. 4 volwassenen en 2 kinderen",
+                "ar": "غرفتا نوم: بحد أقصى 4 بالغين وطفلان",
+                "da": "2 soveværelser: maks. 4 voksne og 2 børn"
+              },
+              {
+                "en": "3 bedroom: max 6 adults and 3 children",
+                "sw": "Vyumba 3 vya kulala: hadi watu wazima 6 na watoto 3",
+                "it": "3 camere da letto: massimo 6 adulti e 3 bambini",
+                "de": "3 Schlafzimmer: max. 6 Erwachsene und 3 Kinder",
+                "fr": "3 chambres : 6 adultes et 3 enfants maximum",
+                "nl": "3 slaapkamers: max. 6 volwassenen en 3 kinderen",
+                "ar": "3 غرف نوم: بحد أقصى 6 بالغين و3 أطفال",
+                "da": "3 soveværelser: maks. 6 voksne og 3 børn"
+              }
+            ]
+          },
+          {
+            "heading": {
+              "en": "Visitors",
+              "sw": "Wageni wa kutembelea",
+              "it": "Visitatori",
+              "de": "Besucher",
+              "fr": "Visiteurs",
+              "nl": "Bezoekers",
+              "ar": "الزوار",
+              "da": "Besøgende"
+            },
+            "items": [
+              {
+                "en": "Get host approval first and tell the guest guardian",
+                "sw": "Pata idhini ya mwenyeji kwanza na umjulishe msimamizi wa wageni",
+                "it": "Chiedete prima l'approvazione dell'host e avvisate il guest guardian",
+                "de": "Holen Sie zuerst die Zustimmung des Gastgebers ein und informieren Sie den Guest Guardian",
+                "fr": "Obtenez d'abord l'accord de l'hôte et prévenez le guest guardian",
+                "nl": "Vraag eerst toestemming aan uw gastheer en laat het de guest guardian weten",
+                "ar": "احصل أولاً على موافقة المضيف وأبلغ مسؤول الضيوف",
+                "da": "Få først værtens godkendelse og giv guest guardian besked"
+              },
+              {
+                "en": "No unregistered guests from the beach or main entrance",
+                "sw": "Hakuna wageni wasiosajiliwa kutoka ufukweni au lango kuu",
+                "it": "Vietato l’ingresso a ospiti non registrati dalla spiaggia o dall’ingresso principale",
+                "de": "Keine nicht angemeldeten Gäste über den Strand oder den Haupteingang",
+                "fr": "Aucun invité non enregistré depuis la plage ou l’entrée principale",
+                "nl": "Geen niet-geregistreerde gasten via het strand of de hoofdingang",
+                "ar": "يُمنع دخول الضيوف غير المسجّلين من الشاطئ أو المدخل الرئيسي",
+                "da": "Ingen uregistrerede gæster fra stranden eller hovedindgangen"
+              },
+              {
+                "en": "Visitors must follow all rules",
+                "sw": "Wageni wa kutembelea lazima wafuate sheria zote",
+                "it": "I visitatori devono rispettare tutte le regole",
+                "de": "Besucher müssen alle Regeln einhalten",
+                "fr": "Les visiteurs doivent respecter toutes les règles",
+                "nl": "Bezoekers moeten zich aan alle regels houden",
+                "ar": "يجب على الزوار الالتزام بجميع القواعد",
+                "da": "Besøgende skal overholde alle regler"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "peace",
+        "icon": "moon",
+        "title": {
+          "en": "Peace and respect",
+          "sw": "Utulivu na heshima",
+          "it": "Quiete e rispetto",
+          "de": "Ruhe und Respekt",
+          "fr": "Calme et respect",
+          "nl": "Rust en respect",
+          "ar": "الهدوء والاحترام",
+          "da": "Ro og respekt"
+        },
+        "sections": [
+          {
+            "items": [
+              {
+                "en": "No parties, events or loud music in the compound",
+                "sw": "Hakuna sherehe, matukio wala muziki wa sauti kubwa ndani ya makazi",
+                "it": "Vietati feste, eventi e musica alta nel complesso",
+                "de": "Keine Partys, Veranstaltungen oder laute Musik in der Anlage",
+                "fr": "Pas de fêtes, d'événements ni de musique forte dans la résidence",
+                "nl": "Geen feesten, evenementen of luide muziek op het terrein",
+                "ar": "لا حفلات ولا مناسبات ولا موسيقى صاخبة داخل المجمّع",
+                "da": "Ingen fester, arrangementer eller høj musik i området"
+              },
+              {
+                "en": "No shouting or loud audio systems at any time",
+                "sw": "Hakuna kupiga kelele wala vifaa vya sauti kubwa wakati wowote",
+                "it": "Vietato urlare o usare impianti audio ad alto volume, in qualsiasi momento",
+                "de": "Zu keiner Zeit Geschrei oder laute Audioanlagen",
+                "fr": "Ni cris ni systèmes audio bruyants, à aucun moment",
+                "nl": "Nooit schreeuwen of luide geluidsinstallaties",
+                "ar": "يُمنع الصراخ أو استخدام أنظمة الصوت العالية في أي وقت",
+                "da": "Ingen råben eller højt lydanlæg på noget tidspunkt"
+              },
+              {
+                "en": "Dress respectfully in shared areas",
+                "sw": "Vaa kwa heshima katika maeneo ya pamoja",
+                "it": "Vestitevi in modo rispettoso nelle aree comuni",
+                "de": "Kleiden Sie sich in Gemeinschaftsbereichen respektvoll",
+                "fr": "Portez une tenue correcte dans les espaces communs",
+                "nl": "Kleed u respectvol in de gemeenschappelijke ruimtes",
+                "ar": "ارتدِ ملابس محتشمة في الأماكن المشتركة",
+                "da": "Vær passende klædt i fællesområderne"
+              },
+              {
+                "en": "Respect the children here and always supervise your own",
+                "sw": "Waheshimu watoto walioko hapa na uwasimamie watoto wako wakati wote",
+                "it": "Rispettate i bambini presenti e sorvegliate sempre i vostri",
+                "de": "Nehmen Sie Rücksicht auf die Kinder hier und beaufsichtigen Sie Ihre eigenen stets",
+                "fr": "Respectez les enfants présents et surveillez toujours les vôtres",
+                "nl": "Respecteer de kinderen hier en houd altijd toezicht op uw eigen kinderen",
+                "ar": "احترم الأطفال هنا واحرص دائماً على مراقبة أطفالك",
+                "da": "Vis hensyn til børnene her, og hold altid opsyn med jeres egne"
+              },
+              {
+                "en": "Do not hang clothes in shared areas or on balcony walls or railings. Your host will show you the drying area",
+                "sw": "Usianike nguo katika maeneo ya pamoja wala kwenye kuta au reli za roshani. Mwenyeji wako atakuonyesha eneo la kuanikia",
+                "it": "Non stendete i panni nelle aree comuni né su muri o ringhiere dei balconi. L'host vi mostrerà la zona per stendere",
+                "de": "Hängen Sie keine Wäsche in Gemeinschaftsbereichen oder an Balkonwänden und -geländern auf. Ihr Gastgeber zeigt Ihnen den Trockenbereich",
+                "fr": "N'étendez pas de linge dans les espaces communs ni sur les murs ou rambardes des balcons. Votre hôte vous montrera l'espace de séchage",
+                "nl": "Hang geen kleding op in gemeenschappelijke ruimtes of aan balkonmuren of -relingen. Uw gastheer wijst u de droogplek",
+                "ar": "لا تنشر الملابس في الأماكن المشتركة أو على جدران الشرفات أو حواجزها. سيُريك مضيفك مكان التجفيف",
+                "da": "Hæng ikke tøj op i fællesområder eller på altanvægge og -rækværk. Jeres vært viser jer tørrepladsen"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pool-beach",
+        "icon": "umbrella",
+        "title": {
+          "en": "Pool and beach",
+          "sw": "Bwawa na ufukwe",
+          "it": "Piscina e spiaggia",
+          "de": "Pool und Strand",
+          "fr": "Piscine et plage",
+          "nl": "Zwembad en strand",
+          "ar": "المسبح والشاطئ",
+          "da": "Pool og strand"
+        },
+        "sections": [
+          {
+            "heading": {
+              "en": "Pool",
+              "sw": "Bwawa la kuogelea",
+              "it": "Piscina",
+              "de": "Pool",
+              "fr": "Piscine",
+              "nl": "Zwembad",
+              "ar": "المسبح",
+              "da": "Pool"
+            },
+            "items": [
+              {
+                "en": "Open to everyone. No lifeguard. Use at your own risk",
+                "sw": "Liko wazi kwa wote. Hakuna mlinzi wa bwawa. Tumia kwa hatari yako mwenyewe",
+                "it": "Aperta a tutti. Nessun bagnino. Uso a vostro rischio",
+                "de": "Für alle geöffnet. Kein Bademeister. Nutzung auf eigene Gefahr",
+                "fr": "Ouverte à tous. Pas de maître-nageur. Baignade à vos risques",
+                "nl": "Open voor iedereen. Geen badmeester. Gebruik op eigen risico",
+                "ar": "مفتوح للجميع. لا يوجد منقذ. الاستخدام على مسؤوليتك",
+                "da": "Åben for alle. Ingen livredder. Brug på eget ansvar"
+              },
+              {
+                "en": "Under-18s need adult supervision",
+                "sw": "Walio chini ya miaka 18 wanahitaji usimamizi wa mtu mzima",
+                "it": "I minori di 18 anni devono essere sorvegliati da un adulto",
+                "de": "Unter 18-Jährige brauchen die Aufsicht eines Erwachsenen",
+                "fr": "Les moins de 18 ans doivent être surveillés par un adulte",
+                "nl": "Kinderen onder 18 jaar moeten onder toezicht van een volwassene staan",
+                "ar": "يحتاج من هم دون 18 عاماً إلى إشراف شخص بالغ",
+                "da": "Personer under 18 år skal være under opsyn af en voksen"
+              },
+              {
+                "en": "Water treatment after 5:30 PM. Pool closes at 6:00 PM",
+                "sw": "Maji husafishwa baada ya 5:30 PM (saa 11:30 jioni). Bwawa hufungwa 6:00 PM (saa 12:00 jioni)",
+                "it": "Trattamento dell'acqua dopo le 17:30. La piscina chiude alle 18:00",
+                "de": "Wasseraufbereitung ab 17:30 Uhr. Der Pool schließt um 18:00 Uhr",
+                "fr": "Traitement de l'eau après 17 h 30. La piscine ferme à 18 h 00",
+                "nl": "Waterbehandeling na 17.30 uur. Het zwembad sluit om 18.00 uur",
+                "ar": "معالجة المياه بعد الساعة 5:30 مساءً. يُغلق المسبح الساعة 6:00 مساءً",
+                "da": "Vandbehandling efter kl. 17.30. Poolen lukker kl. 18.00"
+              },
+              {
+                "en": "Shower first and wear proper swimwear. Infants need swim diapers",
+                "sw": "Oga kwanza na uvae nguo sahihi za kuogelea. Watoto wachanga wanahitaji nepi za kuogelea",
+                "it": "Fate la doccia prima e indossate un costume adeguato. I neonati devono usare pannolini da bagno",
+                "de": "Vorher duschen und angemessene Badekleidung tragen. Kleinkinder brauchen Schwimmwindeln",
+                "fr": "Douchez-vous avant et portez une tenue de bain adaptée. Les bébés doivent porter des couches de bain",
+                "nl": "Douche eerst en draag geschikte zwemkleding. Baby's hebben zwemluiers nodig",
+                "ar": "استحمّ أولاً وارتدِ ملابس سباحة مناسبة. يحتاج الرضّع إلى حفاضات سباحة",
+                "da": "Tag brusebad først og brug ordentlig badetøj. Små børn skal have svømmebleer"
+              },
+              {
+                "en": "No glass in or around the pool. No food, drinks or smoking in it",
+                "sw": "Hakuna vyombo vya kioo ndani au karibu na bwawa. Hakuna chakula, vinywaji wala kuvuta sigara ndani yake",
+                "it": "Vietato il vetro in piscina e nelle vicinanze. Vietati cibo, bevande e fumo in acqua",
+                "de": "Kein Glas im oder am Pool. Kein Essen, keine Getränke und kein Rauchen im Pool",
+                "fr": "Pas de verre dans la piscine ni autour. Ni nourriture, ni boissons, ni cigarette dans l'eau",
+                "nl": "Geen glas in of rond het zwembad. Niet eten, drinken of roken in het water",
+                "ar": "لا زجاج داخل المسبح أو حوله. لا طعام ولا مشروبات ولا تدخين داخله",
+                "da": "Intet glas i eller omkring poolen. Ingen mad, drikke eller rygning i vandet"
+              },
+              {
+                "en": "No pets in the pools. Keep pool showers clean and hygienic",
+                "sw": "Wanyama vipenzi hawaruhusiwi kwenye mabwawa. Weka bafu za bwawa safi na salama kiafya",
+                "it": "Vietati gli animali nelle piscine. Mantenete le docce della piscina pulite e igieniche",
+                "de": "Keine Haustiere in den Pools. Halten Sie die Pool-Duschen sauber und hygienisch",
+                "fr": "Pas d'animaux dans les piscines. Gardez les douches de la piscine propres et hygiéniques",
+                "nl": "Geen huisdieren in de zwembaden. Houd de zwembaddouches schoon en hygiënisch",
+                "ar": "لا حيوانات أليفة في المسابح. حافظ على نظافة دُشّات المسبح",
+                "da": "Ingen kæledyr i poolerne. Hold brusere ved poolen rene og hygiejniske"
+              }
+            ]
+          },
+          {
+            "heading": {
+              "en": "Beach",
+              "sw": "Ufukwe",
+              "it": "Spiaggia",
+              "de": "Strand",
+              "fr": "Plage",
+              "nl": "Strand",
+              "ar": "الشاطئ",
+              "da": "Strand"
+            },
+            "items": [
+              {
+                "en": "Keep children under close adult control. Under-12s must always be accompanied by an adult",
+                "sw": "Watoto wawe chini ya uangalizi wa karibu wa mtu mzima. Walio chini ya miaka 12 lazima wawe na mtu mzima wakati wote",
+                "it": "Tenete i bambini sotto lo stretto controllo di un adulto. I minori di 12 anni devono essere sempre accompagnati da un adulto",
+                "de": "Halten Sie Kinder unter enger Aufsicht eines Erwachsenen. Unter 12-Jährige müssen immer von einem Erwachsenen begleitet werden",
+                "fr": "Gardez les enfants sous la surveillance étroite d'un adulte. Les moins de 12 ans doivent toujours être accompagnés d'un adulte",
+                "nl": "Houd kinderen onder nauw toezicht van een volwassene. Kinderen onder 12 jaar moeten altijd begeleid worden door een volwassene",
+                "ar": "أبقِ الأطفال تحت رقابة شخص بالغ عن قرب. يجب أن يرافق شخص بالغ من هم دون 12 عاماً دائماً",
+                "da": "Hold børn under tæt opsyn af en voksen. Børn under 12 år skal altid være ledsaget af en voksen"
+              },
+              {
+                "en": "The beach is not monitored during the day. Management is not responsible for theft of or damage to belongings",
+                "sw": "Ufukwe haulindwi wakati wa mchana. Uongozi hauwajibiki kwa wizi au uharibifu wa mali",
+                "it": "La spiaggia non è sorvegliata durante il giorno. La direzione non è responsabile di furti o danni agli effetti personali",
+                "de": "Der Strand wird tagsüber nicht überwacht. Die Verwaltung haftet nicht für Diebstahl oder Beschädigung von Gegenständen",
+                "fr": "La plage n'est pas surveillée pendant la journée. La direction n'est pas responsable des vols ou dommages aux effets personnels",
+                "nl": "Het strand wordt overdag niet bewaakt. Het beheer is niet aansprakelijk voor diefstal of beschadiging van eigendommen",
+                "ar": "الشاطئ غير مراقَب خلال النهار. الإدارة غير مسؤولة عن سرقة الممتلكات أو تلفها",
+                "da": "Stranden er ikke overvåget om dagen. Ledelsen er ikke ansvarlig for tyveri af eller skader på ejendele"
+              }
+            ]
+          },
+          {
+            "heading": {
+              "en": "Sunbeds",
+              "sw": "Vitanda vya jua",
+              "it": "Lettini",
+              "de": "Sonnenliegen",
+              "fr": "Transats",
+              "nl": "Ligbedden",
+              "ar": "كراسي التشمّس",
+              "da": "Liggestole"
+            },
+            "items": [
+              {
+                "en": "No reserving or exclusive use of sunbeds or umbrellas at the pool or beach, including leaving towels or items",
+                "sw": "Usihifadhi wala kutumia peke yako vitanda vya jua au miavuli kwenye bwawa au ufukweni, ikiwemo kuacha taulo au vitu",
+                "it": "Vietato riservare o usare in esclusiva lettini o ombrelloni in piscina o in spiaggia, anche lasciando asciugamani o oggetti",
+                "de": "Kein Reservieren oder exklusives Nutzen von Liegen oder Sonnenschirmen am Pool oder Strand, auch nicht durch Handtücher oder Gegenstände",
+                "fr": "Interdit de réserver ou d'accaparer transats ou parasols à la piscine ou à la plage, y compris en y laissant serviettes ou objets",
+                "nl": "Ligbedden en parasols bij het zwembad of op het strand niet reserveren of voor uzelf houden, ook niet door handdoeken of spullen achter te laten",
+                "ar": "يُمنع حجز كراسي التشمّس أو المظلات عند المسبح أو الشاطئ أو استخدامها حصرياً، بما في ذلك ترك المناشف أو الأغراض عليها",
+                "da": "Ingen reservation eller eksklusiv brug af liggestole eller parasoller ved poolen eller stranden, heller ikke ved at efterlade håndklæder eller ting"
+              },
+              {
+                "en": "Cover pool beds with the host's towel when using sunbeds",
+                "sw": "Funika vitanda vya bwawa kwa taulo ya mwenyeji unapotumia vitanda vya jua",
+                "it": "Coprite i lettini della piscina con l'asciugamano dell'host quando li usate",
+                "de": "Decken Sie die Poolliegen bei Benutzung mit dem Handtuch des Gastgebers ab",
+                "fr": "Couvrez les lits de piscine avec la serviette de l'hôte lorsque vous utilisez les transats",
+                "nl": "Leg de handdoek van de gastheer op het ligbed wanneer u het gebruikt",
+                "ar": "غطِّ أسرّة المسبح بمنشفة المضيف عند استخدام كراسي التشمّس",
+                "da": "Læg værtens håndklæde på liggestolen, når I bruger den"
+              },
+              {
+                "en": "Loungers may be placed under the beach gazebos",
+                "sw": "Viti vya kupumzikia vinaweza kuwekwa chini ya vibanda vya ufukweni",
+                "it": "I lettini possono essere posizionati sotto i gazebo della spiaggia",
+                "de": "Liegen dürfen unter die Strandpavillons gestellt werden",
+                "fr": "Les chaises longues peuvent être placées sous les gazebos de la plage",
+                "nl": "Ligstoelen mogen onder de strandpaviljoens worden gezet",
+                "ar": "يمكن وضع كراسي الاسترخاء تحت مظلات الشاطئ",
+                "da": "Liggestole må stilles under strandpavillonerne"
+              },
+              {
+                "en": "Unattended items will be collected and kept at Alex's office",
+                "sw": "Vitu vilivyoachwa bila mtu vitakusanywa na kuhifadhiwa katika ofisi ya Alex",
+                "it": "Gli oggetti incustoditi verranno raccolti e custoditi nell'ufficio di Alex",
+                "de": "Unbeaufsichtigte Gegenstände werden eingesammelt und in Alex' Büro aufbewahrt",
+                "fr": "Les objets laissés sans surveillance seront ramassés et conservés au bureau d'Alex",
+                "nl": "Achtergelaten spullen worden opgehaald en bewaard op het kantoor van Alex",
+                "ar": "ستُجمع الأغراض المتروكة وتُحفظ في مكتب Alex",
+                "da": "Efterladte ting bliver samlet ind og opbevaret på Alex' kontor"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pets-smoking-fire",
+        "icon": "paw",
+        "title": {
+          "en": "Pets, smoking and fire",
+          "sw": "Wanyama vipenzi, sigara na moto",
+          "it": "Animali, fumo e fuoco",
+          "de": "Haustiere, Rauchen und Feuer",
+          "fr": "Animaux, tabac et feu",
+          "nl": "Huisdieren, roken en vuur",
+          "ar": "الحيوانات الأليفة والتدخين والنار",
+          "da": "Kæledyr, rygning og ild"
+        },
+        "sections": [
+          {
+            "items": [
+              {
+                "en": "Pets need host approval. Keep them safe and do not let them disturb the village",
+                "sw": "Wanyama vipenzi wanahitaji idhini ya mwenyeji. Walinde na usiwaache wasumbue kijiji",
+                "it": "Gli animali domestici richiedono l'approvazione dell'host. Teneteli al sicuro e non lasciate che disturbino il villaggio",
+                "de": "Haustiere benötigen die Zustimmung des Gastgebers. Achten Sie auf ihre Sicherheit und lassen Sie sie das Dorf nicht stören",
+                "fr": "Les animaux doivent être approuvés par l'hôte. Veillez à leur sécurité et ne les laissez pas déranger le village",
+                "nl": "Huisdieren alleen met toestemming van de gastheer. Zorg dat ze veilig zijn en het dorp niet storen",
+                "ar": "تحتاج الحيوانات الأليفة إلى موافقة المضيف. حافظ على سلامتها ولا تدعها تُزعج القرية",
+                "da": "Kæledyr kræver værtens godkendelse. Pas på dem, og lad dem ikke forstyrre landsbyen"
+              },
+              {
+                "en": "Owners are responsible. Pets must not damage or dirty shared areas",
+                "sw": "Wamiliki wanawajibika. Wanyama vipenzi wasiharibu wala kuchafua maeneo ya pamoja",
+                "it": "I proprietari ne sono responsabili. Gli animali non devono danneggiare né sporcare le aree comuni",
+                "de": "Die Halter sind verantwortlich. Haustiere dürfen Gemeinschaftsbereiche weder beschädigen noch verschmutzen",
+                "fr": "Les propriétaires sont responsables. Les animaux ne doivent ni abîmer ni salir les espaces communs",
+                "nl": "Eigenaren zijn verantwoordelijk. Huisdieren mogen gemeenschappelijke ruimtes niet beschadigen of bevuilen",
+                "ar": "أصحابها مسؤولون عنها. يجب ألا تُتلف الحيوانات الأليفة الأماكن المشتركة أو توسّخها",
+                "da": "Ejerne har ansvaret. Kæledyr må ikke beskadige eller svine fællesområderne til"
+              },
+              {
+                "en": "No smoking indoors. Use designated outdoor areas and ashtrays",
+                "sw": "Usivute sigara ndani ya nyumba. Tumia maeneo maalum ya nje na visahani vya majivu",
+                "it": "Vietato fumare all'interno. Usate le aree esterne designate e i posacenere",
+                "de": "Rauchen in Innenräumen verboten. Nutzen Sie die ausgewiesenen Außenbereiche und Aschenbecher",
+                "fr": "Interdiction de fumer à l'intérieur. Utilisez les espaces extérieurs prévus et les cendriers",
+                "nl": "Niet roken binnen. Gebruik de aangewezen buitenplekken en asbakken",
+                "ar": "يُمنع التدخين في الداخل. استخدم الأماكن الخارجية المخصصة والمنافض",
+                "da": "Rygning forbudt indendørs. Brug de anviste udendørsområder og askebægre"
+              },
+              {
+                "en": "No open flames, fires or barbecues, including beach bonfires",
+                "sw": "Hakuna moto wa wazi, mioto wala nyama choma (barbecue), ikiwemo mioto ya ufukweni",
+                "it": "Vietati fiamme libere, fuochi e barbecue, compresi i falò in spiaggia",
+                "de": "Kein offenes Feuer, keine Feuerstellen oder Grills, auch keine Lagerfeuer am Strand",
+                "fr": "Pas de flammes nues, de feux ni de barbecues, y compris les feux de camp sur la plage",
+                "nl": "Geen open vuur, vuren of barbecues, ook geen kampvuren op het strand",
+                "ar": "لا لهب مكشوف ولا نيران ولا شواء، بما في ذلك نيران المخيّمات على الشاطئ",
+                "da": "Ingen åben ild, bål eller grill, heller ikke bål på stranden"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "power-water-waste",
+        "icon": "bolt",
+        "title": {
+          "en": "Power, water and waste",
+          "sw": "Umeme, maji na taka",
+          "it": "Elettricità, acqua e rifiuti",
+          "de": "Strom, Wasser und Abfall",
+          "fr": "Électricité, eau et déchets",
+          "nl": "Stroom, water en afval",
+          "ar": "الكهرباء والماء والنفايات",
+          "da": "Strøm, vand og affald"
+        },
+        "sections": [
+          {
+            "items": [
+              {
+                "en": "Generator: 6–10 AM, 12–2 PM and 6 PM–midnight",
+                "sw": "Jenereta: 6–10 AM, 12–2 PM na 6 PM hadi usiku wa manane",
+                "it": "Generatore: 6–10, 12–14 e dalle 18 a mezzanotte",
+                "de": "Generator: 6–10 Uhr, 12–14 Uhr und 18 Uhr bis Mitternacht",
+                "fr": "Groupe électrogène : 6 h–10 h, 12 h–14 h et 18 h–minuit",
+                "nl": "Generator: 6–10 uur, 12–14 uur en 18 uur tot middernacht",
+                "ar": "المولّد: 6–10 صباحاً، و12–2 ظهراً، ومن 6 مساءً حتى منتصف الليل",
+                "da": "Generator: kl. 6–10, 12–14 og 18 til midnat"
+              },
+              {
+                "en": "It is for emergencies only. Avoid overloading it during blackouts",
+                "sw": "Ni kwa dharura tu. Epuka kuilemea wakati umeme unapokatika",
+                "it": "È solo per le emergenze. Evitate di sovraccaricarlo durante i blackout",
+                "de": "Er ist nur für Notfälle gedacht. Überlasten Sie ihn bei Stromausfällen nicht",
+                "fr": "Il est réservé aux urgences. Évitez de le surcharger pendant les coupures de courant",
+                "nl": "Hij is alleen voor noodgevallen. Overbelast hem niet tijdens stroomuitval",
+                "ar": "إنه للطوارئ فقط. تجنّب تحميله فوق طاقته أثناء انقطاع الكهرباء",
+                "da": "Den er kun til nødsituationer. Undgå at overbelaste den under strømafbrydelser"
+              },
+              {
+                "en": "Dhahabu Village protects the environment. Please save water and power",
+                "sw": "Dhahabu Village inalinda mazingira. Tafadhali tumia maji na umeme kwa uangalifu",
+                "it": "Dhahabu Village tutela l'ambiente. Vi preghiamo di risparmiare acqua ed elettricità",
+                "de": "Dhahabu Village schützt die Umwelt. Bitte sparen Sie Wasser und Strom",
+                "fr": "Dhahabu Village protège l'environnement. Merci d'économiser l'eau et l'électricité",
+                "nl": "Dhahabu Village beschermt het milieu. Ga zuinig om met water en stroom",
+                "ar": "تحمي Dhahabu Village البيئة. يُرجى ترشيد استهلاك الماء والكهرباء",
+                "da": "Dhahabu Village passer på miljøet. Spar venligst på vand og strøm"
+              },
+              {
+                "en": "Separate plastic, glass, aluminium and paper into their own containers. Use the designated collection areas",
+                "sw": "Tenganisha plastiki, kioo, alumini na karatasi katika vyombo vyake. Tumia maeneo maalum ya kukusanyia",
+                "it": "Separate plastica, vetro, alluminio e carta nei rispettivi contenitori. Usate le aree di raccolta designate",
+                "de": "Trennen Sie Plastik, Glas, Aluminium und Papier in die jeweiligen Behälter. Nutzen Sie die ausgewiesenen Sammelstellen",
+                "fr": "Triez le plastique, le verre, l'aluminium et le papier dans leurs conteneurs respectifs. Utilisez les points de collecte prévus",
+                "nl": "Scheid plastic, glas, aluminium en papier in de juiste bakken. Gebruik de aangewezen inzamelplaatsen",
+                "ar": "افصل البلاستيك والزجاج والألمنيوم والورق كلٌّ في حاويته. استخدم أماكن الجمع المخصصة",
+                "da": "Sorter plast, glas, aluminium og papir i hver sin beholder. Brug de anviste opsamlingssteder"
+              },
+              {
+                "en": "Leave all waste only in designated places",
+                "sw": "Acha taka zote katika maeneo maalum pekee",
+                "it": "Lasciate i rifiuti solo nei luoghi designati",
+                "de": "Entsorgen Sie Abfall nur an den dafür vorgesehenen Stellen",
+                "fr": "Déposez les déchets uniquement aux endroits prévus",
+                "nl": "Laat afval alleen achter op de aangewezen plekken",
+                "ar": "اترك جميع النفايات في الأماكن المخصصة فقط",
+                "da": "Efterlad kun affald på de anviste steder"
+              },
+              {
+                "en": "Do not put items in drains that could block or damage them. Repair costs will be charged",
+                "sw": "Usiweke kwenye mifereji vitu vinavyoweza kuiziba au kuiharibu. Gharama za matengenezo zitatozwa",
+                "it": "Non gettate negli scarichi oggetti che possano ostruirli o danneggiarli. I costi di riparazione saranno addebitati",
+                "de": "Werfen Sie nichts in die Abflüsse, das sie verstopfen oder beschädigen könnte. Reparaturkosten werden berechnet",
+                "fr": "Ne jetez rien dans les canalisations qui pourrait les boucher ou les endommager. Les frais de réparation seront facturés",
+                "nl": "Gooi niets in de afvoer dat verstopping of schade kan veroorzaken. Reparatiekosten worden in rekening gebracht",
+                "ar": "لا تضع في المصارف أشياء قد تسدّها أو تُتلفها. ستُحتسب تكاليف الإصلاح",
+                "da": "Kom ikke noget i afløbene, der kan stoppe eller beskadige dem. Reparationer bliver faktureret"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "care-safety",
+        "icon": "shield",
+        "title": {
+          "en": "Care and safety",
+          "sw": "Utunzaji na usalama",
+          "it": "Cura e sicurezza",
+          "de": "Sorgfalt und Sicherheit",
+          "fr": "Soin et sécurité",
+          "nl": "Zorg en veiligheid",
+          "ar": "العناية والسلامة",
+          "da": "Omhu og sikkerhed"
+        },
+        "sections": [
+          {
+            "items": [
+              {
+                "en": "Take care of the house, furniture and facilities",
+                "sw": "Itunze nyumba, samani na vifaa",
+                "it": "Abbiate cura della casa, dei mobili e delle strutture",
+                "de": "Gehen Sie sorgsam mit dem Haus, den Möbeln und den Einrichtungen um",
+                "fr": "Prenez soin de la maison, du mobilier et des équipements",
+                "nl": "Ga zorgvuldig om met het huis, het meubilair en de voorzieningen",
+                "ar": "اعتنِ بالمنزل والأثاث والمرافق",
+                "da": "Pas godt på huset, møblerne og faciliteterne"
+              },
+              {
+                "en": "You are responsible for damage or breakages during your stay",
+                "sw": "Unawajibika kwa uharibifu au kuvunjika kwa vitu wakati wa kukaa kwako",
+                "it": "Siete responsabili di danni o rotture durante il soggiorno",
+                "de": "Sie haften für Schäden oder Bruch während Ihres Aufenthalts",
+                "fr": "Vous êtes responsable des dégâts ou de la casse pendant votre séjour",
+                "nl": "U bent aansprakelijk voor schade of breuk tijdens uw verblijf",
+                "ar": "أنت مسؤول عن أي أضرار أو كسور خلال إقامتك",
+                "da": "I er ansvarlige for skader under jeres ophold"
+              },
+              {
+                "en": "Report faults or damage to your host promptly. Do not attempt repairs",
+                "sw": "Ripoti hitilafu au uharibifu kwa mwenyeji wako haraka. Usijaribu kufanya matengenezo",
+                "it": "Segnalate subito guasti o danni all'host. Non tentate riparazioni",
+                "de": "Melden Sie Defekte oder Schäden umgehend Ihrem Gastgeber. Versuchen Sie keine Reparaturen",
+                "fr": "Signalez rapidement pannes ou dégâts à votre hôte. N'essayez pas de réparer vous-même",
+                "nl": "Meld storingen of schade direct aan uw gastheer. Probeer niets zelf te repareren",
+                "ar": "أبلغ مضيفك فوراً بالأعطال أو الأضرار. لا تحاول الإصلاح بنفسك",
+                "da": "Meld fejl eller skader til jeres vært med det samme. Forsøg ikke selv at reparere"
+              },
+              {
+                "en": "The compound has security, but you are responsible for your belongings",
+                "sw": "Makazi yana ulinzi, lakini unawajibika kwa mali zako",
+                "it": "Il complesso è sorvegliato, ma siete responsabili dei vostri effetti personali",
+                "de": "Die Anlage ist bewacht, aber Sie sind für Ihre Sachen selbst verantwortlich",
+                "fr": "La résidence est sécurisée, mais vous êtes responsable de vos affaires",
+                "nl": "Het terrein wordt bewaakt, maar u bent zelf verantwoordelijk voor uw spullen",
+                "ar": "المجمّع محروس، لكنك مسؤول عن ممتلكاتك",
+                "da": "Området er bevogtet, men I har selv ansvaret for jeres ejendele"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "ack": {
+      "title": {
+        "en": "Confirm the House Rules",
+        "sw": "Thibitisha Sheria za Nyumba",
+        "it": "Conferma delle regole della casa",
+        "de": "Bestätigung der Hausregeln",
+        "fr": "Confirmation des règles de la maison",
+        "nl": "Bevestiging van de huisregels",
+        "ar": "تأكيد قواعد المنزل",
+        "da": "Bekræftelse af husreglerne"
+      },
+      "text": {
+        "en": "Please confirm that you have read the House Rules. Your confirmation goes to your host by WhatsApp.",
+        "sw": "Tafadhali thibitisha kwamba umesoma Sheria za Nyumba. Uthibitisho wako unamfikia mwenyeji wako kupitia WhatsApp.",
+        "it": "Confermate di aver letto le regole della casa. La conferma arriva all’host tramite WhatsApp.",
+        "de": "Bitte bestätigen Sie, dass Sie die Hausregeln gelesen haben. Ihre Bestätigung geht per WhatsApp an Ihren Gastgeber.",
+        "fr": "Merci de confirmer que vous avez lu les règles de la maison. Votre confirmation est envoyée à votre hôte par WhatsApp.",
+        "nl": "Bevestig dat u de huisregels hebt gelezen. Uw bevestiging gaat via WhatsApp naar uw gastheer.",
+        "ar": "يُرجى تأكيد أنك قرأت قواعد المنزل. يصل تأكيدك إلى مضيفك عبر واتساب.",
+        "da": "Bekræft venligst, at I har læst husreglerne. Bekræftelsen sendes til jeres vært via WhatsApp."
+      },
+      "checkbox": {
+        "en": "I have read and agree to the House Rules.",
+        "sw": "Nimesoma na ninakubali Sheria za Nyumba.",
+        "it": "Ho letto e accetto le regole della casa.",
+        "de": "Ich habe die Hausregeln gelesen und bin damit einverstanden.",
+        "fr": "J’ai lu et j’accepte les règles de la maison.",
+        "nl": "Ik heb de huisregels gelezen en ga ermee akkoord.",
+        "ar": "لقد قرأت قواعد المنزل وأوافق عليها.",
+        "da": "Jeg har læst og accepterer husreglerne."
+      },
+      "house": {
+        "en": "House you are staying in (optional)",
+        "sw": "Nyumba unayokaa (si lazima)",
+        "it": "Casa in cui alloggiate (facoltativo)",
+        "de": "Ihr Haus (optional)",
+        "fr": "Maison où vous séjournez (facultatif)",
+        "nl": "Huis waar u verblijft (optioneel)",
+        "ar": "المنزل الذي تقيم فيه (اختياري)",
+        "da": "Huset I bor i (valgfrit)"
+      },
+      "button": {
+        "en": "Send confirmation",
+        "sw": "Tuma uthibitisho",
+        "it": "Invia conferma",
+        "de": "Bestätigung senden",
+        "fr": "Envoyer la confirmation",
+        "nl": "Bevestiging sturen",
+        "ar": "أرسل التأكيد",
+        "da": "Send bekræftelse"
+      }
+    }
+  },
+  "contacts": [
+    {
+      "id": "host",
+      "name": {
+        "en": "Your host",
+        "sw": "Mwenyeji wako",
+        "it": "Il vostro host",
+        "de": "Ihr Gastgeber",
+        "fr": "Votre hôte",
+        "nl": "Uw gastheer",
+        "ar": "مضيفك",
+        "da": "Jeres vært"
+      },
+      "role": {
+        "en": "Host",
+        "sw": "Mwenyeji",
+        "it": "Host",
+        "de": "Gastgeber",
+        "fr": "Hôte",
+        "nl": "Gastheer",
+        "ar": "المضيف",
+        "da": "Vært"
+      },
+      "phones": [
+        "0703 988 695"
+      ],
+      "whatsapp": "0703 988 695",
+      "emergency": false
+    },
+    {
+      "id": "redcross",
+      "name": "Red Cross ambulance",
+      "role": {
+        "en": "Ambulance",
+        "sw": "Gari la wagonjwa",
+        "it": "Ambulanza",
+        "de": "Krankenwagen",
+        "fr": "Ambulance",
+        "nl": "Ambulance",
+        "ar": "الإسعاف",
+        "da": "Ambulance"
+      },
+      "phones": [
+        "0738 395 395",
+        "0700 395 395"
+      ],
+      "whatsapp": "",
+      "emergency": true
+    },
+    {
+      "id": "twafik",
+      "name": "Twafik Hospital",
+      "role": {
+        "en": "Hospital",
+        "sw": "Hospitali",
+        "it": "Ospedale",
+        "de": "Krankenhaus",
+        "fr": "Hôpital",
+        "nl": "Ziekenhuis",
+        "ar": "المستشفى",
+        "da": "Hospital"
+      },
+      "phones": [
+        "042 2130204"
+      ],
+      "whatsapp": "",
+      "emergency": true
+    },
+    {
+      "id": "fire",
+      "name": "Fire Department",
+      "role": {
+        "en": "Fire and rescue",
+        "sw": "Zimamoto",
+        "it": "Vigili del fuoco",
+        "de": "Feuerwehr",
+        "fr": "Pompiers",
+        "nl": "Brandweer",
+        "ar": "الإطفاء والإنقاذ",
+        "da": "Brandvæsen"
+      },
+      "phones": [
+        "0733 550 990",
+        "0718 242 343"
+      ],
+      "whatsapp": "",
+      "emergency": true
+    }
+  ],
+  "wifi": {
+    "intro": {
+      "en": "Each house has its own Wi-Fi, because the houses belong to different owners.",
+      "sw": "Kila nyumba ina Wi-Fi yake, kwa sababu nyumba zina wamiliki tofauti.",
+      "it": "Ogni casa ha il proprio Wi-Fi, perché le case appartengono a proprietari diversi.",
+      "de": "Jedes Haus hat sein eigenes WLAN, da die Häuser verschiedenen Eigentümern gehören.",
+      "fr": "Chaque maison a son propre Wi-Fi, car les maisons appartiennent à des propriétaires différents.",
+      "nl": "Elk huis heeft eigen wifi, omdat de huizen verschillende eigenaren hebben.",
+      "ar": "لكل منزل شبكة واي فاي خاصة به، لأن المنازل تعود لملّاك مختلفين.",
+      "da": "Hvert hus har sit eget Wi-Fi, fordi husene har forskellige ejere."
+    },
+    "sections": [
+      {
+        "items": [
+          {
+            "en": "You will find the network name and password in your house",
+            "sw": "Utapata jina la mtandao na nenosiri ndani ya nyumba yako",
+            "it": "Troverete il nome della rete e la password nella vostra casa",
+            "de": "Netzwerkname und Passwort finden Sie in Ihrem Haus",
+            "fr": "Vous trouverez le nom du réseau et le mot de passe dans votre maison",
+            "nl": "De netwerknaam en het wachtwoord vindt u in uw huis",
+            "ar": "ستجد اسم الشبكة وكلمة المرور في منزلك",
+            "da": "Netværksnavn og adgangskode finder I i huset"
+          },
+          {
+            "en": "If the Wi-Fi is not working, contact your host",
+            "sw": "Ikiwa Wi-Fi haifanyi kazi, wasiliana na mwenyeji wako",
+            "it": "Se il Wi-Fi non funziona, contattate l'host",
+            "de": "Wenn das WLAN nicht funktioniert, wenden Sie sich an Ihren Gastgeber",
+            "fr": "Si le Wi-Fi ne fonctionne pas, contactez votre hôte",
+            "nl": "Werkt de wifi niet? Neem contact op met uw gastheer",
+            "ar": "إذا لم تعمل شبكة الواي فاي، تواصل مع مضيفك",
+            "da": "Hvis Wi-Fi ikke virker, så kontakt jeres vært"
+          }
+        ]
+      }
+    ],
+    "joke": {
+      "title": {
+        "en": "When the Wi-Fi is slow",
+        "sw": "Wi-Fi ikienda pole pole",
+        "it": "Quando il Wi-Fi è lento",
+        "de": "Wenn das WLAN langsam ist",
+        "fr": "Quand le Wi-Fi rame",
+        "nl": "Als de wifi traag is",
+        "ar": "عندما يكون الواي فاي بطيئاً",
+        "da": "Når Wi-Fi’en er langsom"
+      },
+      "text": {
+        "en": "Wi-Fi feeling slow? It’s on beach time too. Put your phone down for a moment: the ocean view loads instantly.",
+        "sw": "Wi-Fi inaenda pole pole? Nayo imezoea maisha ya pwani, pole pole. Weka simu chini kidogo: mandhari ya bahari hupakia papo hapo.",
+        "it": "Il Wi-Fi è lento? Anche lui è in modalità spiaggia. Posate il telefono un attimo: la vista sull’oceano si carica all’istante.",
+        "de": "Das WLAN ist langsam? Es ist auch im Strandmodus. Legen Sie das Handy kurz weg: Der Meerblick lädt sofort.",
+        "fr": "Le Wi-Fi est lent ? Lui aussi vit à l’heure de la plage. Posez votre téléphone un instant : la vue sur l’océan se charge instantanément.",
+        "nl": "Is de wifi traag? Die leeft ook op strandtijd. Leg uw telefoon even weg: het uitzicht op de oceaan laadt meteen.",
+        "ar": "الواي فاي بطيء؟ إنه أيضاً يعيش على إيقاع الشاطئ. ضع هاتفك جانباً قليلاً: منظر المحيط يظهر فوراً.",
+        "da": "Er Wi-Fi’en langsom? Den er også på strandtid. Læg telefonen væk et øjeblik: havudsigten indlæses med det samme."
+      }
+    }
+  },
+  "checkin": {
+    "sections": [
+      {
+        "heading": {
+          "en": "Arrival",
+          "sw": "Kuwasili",
+          "it": "Arrivo",
+          "de": "Ankunft",
+          "fr": "Arrivée",
+          "nl": "Aankomst",
+          "ar": "الوصول",
+          "da": "Ankomst"
+        },
+        "items": [
+          {
+            "en": "Arrange early check-in with your host and advise the guest guardian",
+            "sw": "Panga kuingia mapema na mwenyeji wako, na umjulishe msimamizi wa wageni (guest guardian)",
+            "it": "Concordate un check-in anticipato con l'host e avvisate il guest guardian",
+            "de": "Früheren Check-in bitte mit Ihrem Gastgeber vereinbaren und den Guest Guardian informieren",
+            "fr": "Convenez d'une arrivée anticipée avec votre hôte et prévenez le guest guardian",
+            "nl": "Spreek vroeg inchecken af met uw gastheer en laat het de guest guardian weten",
+            "ar": "رتّب تسجيل الوصول المبكر مع مضيفك وأبلغ مسؤول الضيوف (guest guardian)",
+            "da": "Aftal tidlig indtjekning med jeres vært og giv guest guardian besked"
+          }
+        ]
+      },
+      {
+        "heading": {
+          "en": "Registration",
+          "sw": "Usajili",
+          "it": "Registrazione",
+          "de": "Anmeldung",
+          "fr": "Enregistrement",
+          "nl": "Registratie",
+          "ar": "التسجيل",
+          "da": "Registrering"
+        },
+        "steps": true,
+        "items": [
+          {
+            "en": "Before you arrive, send your host the full names of everyone staying, so they can register you with Dhahabu Village security",
+            "sw": "Kabla ya kuwasili, mtumie mwenyeji wako majina kamili ya wote watakaokaa, ili akusajili kwa walinzi wa Dhahabu Village",
+            "it": "Prima dell'arrivo, inviate all'host i nomi completi di tutti gli ospiti, così potrà registrarvi presso la sicurezza di Dhahabu Village",
+            "de": "Senden Sie Ihrem Gastgeber vor der Anreise die vollständigen Namen aller Gäste, damit er Sie beim Sicherheitsdienst von Dhahabu Village anmelden kann",
+            "fr": "Avant votre arrivée, envoyez à votre hôte les noms complets de toutes les personnes, afin qu'il vous enregistre auprès de la sécurité de Dhahabu Village",
+            "nl": "Stuur uw gastheer vóór aankomst de volledige namen van alle gasten, zodat u kunt worden aangemeld bij de beveiliging van Dhahabu Village",
+            "ar": "قبل وصولك، أرسل إلى مضيفك الأسماء الكاملة لجميع المقيمين ليتمكن من تسجيلكم لدى أمن Dhahabu Village",
+            "da": "Send jeres vært de fulde navne på alle gæster inden ankomst, så I kan blive registreret hos sikkerhedsvagten i Dhahabu Village"
+          },
+          {
+            "en": "At the main gate, give security your name and the house you are staying in",
+            "sw": "Kwenye lango kuu, wape walinzi jina lako na nyumba unayokaa",
+            "it": "All'ingresso principale, comunicate alla sicurezza il vostro nome e la casa in cui alloggiate",
+            "de": "Nennen Sie am Haupttor dem Sicherheitsdienst Ihren Namen und Ihr Haus",
+            "fr": "À l'entrée principale, donnez à la sécurité votre nom et la maison où vous séjournez",
+            "nl": "Geef bij de hoofdingang uw naam en het huis waar u verblijft door aan de beveiliging",
+            "ar": "عند البوابة الرئيسية، أعطِ الأمن اسمك واسم المنزل الذي تقيم فيه",
+            "da": "Oplys ved hovedporten jeres navn og hvilket hus I bor i til vagten"
+          },
+          {
+            "en": "Have an ID or passport ready for each adult",
+            "sw": "Kuwa na kitambulisho au pasipoti ya kila mtu mzima",
+            "it": "Tenete pronto un documento d’identità o passaporto per ogni adulto",
+            "de": "Halten Sie für jeden Erwachsenen einen Ausweis oder Reisepass bereit",
+            "fr": "Préparez une pièce d’identité ou un passeport pour chaque adulte",
+            "nl": "Houd voor elke volwassene een identiteitsbewijs of paspoort bij de hand",
+            "ar": "جهّز بطاقة هوية أو جواز سفر لكل شخص بالغ",
+            "da": "Hav ID eller pas klar for hver voksen"
+          }
+        ]
+      },
+      {
+        "heading": {
+          "en": "Settling in",
+          "sw": "Kujipanga",
+          "it": "Sistemazione",
+          "de": "Ankommen",
+          "fr": "Installation",
+          "nl": "Inrichten",
+          "ar": "الاستقرار",
+          "da": "Kom godt på plads"
+        },
+        "items": [
+          {
+            "en": "The guest guardian will show you the house and give you the keys",
+            "sw": "Msimamizi wa wageni atakuonyesha nyumba na kukupa funguo",
+            "it": "Il guest guardian vi mostrerà la casa e vi consegnerà le chiavi",
+            "de": "Der Guest Guardian zeigt Ihnen das Haus und übergibt Ihnen die Schlüssel",
+            "fr": "Le guest guardian vous fera visiter la maison et vous remettra les clés",
+            "nl": "De guest guardian laat u het huis zien en geeft u de sleutels",
+            "ar": "سيُريك مسؤول الضيوف المنزل ويسلّمك المفاتيح",
+            "da": "Guest guardian viser jer huset og giver jer nøglerne"
+          },
+          {
+            "en": "Check the house and tell your host straight away if anything is missing or damaged",
+            "sw": "Kagua nyumba na umjulishe mwenyeji wako mara moja kama kuna kitu kinachokosekana au kilichoharibika",
+            "it": "Controllate la casa e avvisate subito l'host se manca qualcosa o se c'è qualche danno",
+            "de": "Prüfen Sie das Haus und melden Sie Ihrem Gastgeber sofort, wenn etwas fehlt oder beschädigt ist",
+            "fr": "Vérifiez la maison et signalez immédiatement à votre hôte tout objet manquant ou abîmé",
+            "nl": "Controleer het huis en meld het meteen aan uw gastheer als er iets ontbreekt of beschadigd is",
+            "ar": "افحص المنزل وأخبر مضيفك فوراً إذا كان هناك شيء مفقود أو تالف",
+            "da": "Tjek huset og sig straks til jeres vært, hvis noget mangler eller er beskadiget"
+          },
+          {
+            "en": "The Wi-Fi name and password are in your house",
+            "sw": "Jina la Wi-Fi na nenosiri viko ndani ya nyumba yako",
+            "it": "Nome e password del Wi-Fi si trovano nella vostra casa",
+            "de": "WLAN-Name und Passwort finden Sie in Ihrem Haus",
+            "fr": "Le nom et le mot de passe du Wi-Fi se trouvent dans votre maison",
+            "nl": "De wifinaam en het wachtwoord vindt u in uw huis",
+            "ar": "اسم شبكة الواي فاي وكلمة المرور موجودان في منزلك",
+            "da": "Wi-Fi-navn og adgangskode finder I i huset"
+          }
+        ]
+      }
+    ]
+  },
+  "checkout": {
+    "sections": [
+      {
+        "items": [
+          {
+            "en": "Arrange late check-out with your host and advise the guest guardian",
+            "sw": "Panga kuondoka kuchelewa na mwenyeji wako, na umjulishe msimamizi wa wageni (guest guardian)",
+            "it": "Concordate un check-out posticipato con l'host e avvisate il guest guardian",
+            "de": "Späteren Check-out bitte mit Ihrem Gastgeber vereinbaren und den Guest Guardian informieren",
+            "fr": "Convenez d'un départ tardif avec votre hôte et prévenez le guest guardian",
+            "nl": "Spreek laat uitchecken af met uw gastheer en laat het de guest guardian weten",
+            "ar": "رتّب المغادرة المتأخرة مع مضيفك وأبلغ مسؤول الضيوف",
+            "da": "Aftal sen udtjekning med jeres vært og giv guest guardian besked"
+          }
+        ]
+      },
+      {
+        "heading": {
+          "en": "Before you leave",
+          "sw": "Kabla ya kuondoka",
+          "it": "Prima di partire",
+          "de": "Bevor Sie abreisen",
+          "fr": "Avant de partir",
+          "nl": "Voor vertrek",
+          "ar": "قبل المغادرة",
+          "da": "Før I rejser"
+        },
+        "items": [
+          {
+            "en": "Check every room for your belongings: wardrobes, drawers, bathroom, fridge and under the beds",
+            "sw": "Kagua kila chumba kwa ajili ya mali zako: kabati, droo, bafu, friji na chini ya vitanda",
+            "it": "Controllate ogni stanza per i vostri oggetti: armadi, cassetti, bagno, frigorifero e sotto i letti",
+            "de": "Prüfen Sie jedes Zimmer auf Ihre Sachen: Schränke, Schubladen, Bad, Kühlschrank und unter den Betten",
+            "fr": "Vérifiez chaque pièce pour vos affaires : armoires, tiroirs, salle de bain, réfrigérateur et sous les lits",
+            "nl": "Controleer elke kamer op uw spullen: kasten, lades, badkamer, koelkast en onder de bedden",
+            "ar": "تفقّد كل غرفة بحثاً عن أغراضك: الخزائن والأدراج والحمّام والثلاجة وتحت الأسرّة",
+            "da": "Tjek hvert rum for jeres ting: skabe, skuffer, badeværelse, køleskab og under sengene"
+          },
+          {
+            "en": "Switch off all lights, fans, air conditioning and appliances",
+            "sw": "Zima taa zote, feni, viyoyozi na vifaa vyote vya umeme",
+            "it": "Spegnete tutte le luci, i ventilatori, l'aria condizionata e gli elettrodomestici",
+            "de": "Schalten Sie alle Lichter, Ventilatoren, die Klimaanlage und alle Geräte aus",
+            "fr": "Éteignez toutes les lumières, les ventilateurs, la climatisation et les appareils",
+            "nl": "Zet alle lampen, ventilatoren, airconditioning en apparaten uit",
+            "ar": "أطفئ جميع الأضواء والمراوح والمكيّفات والأجهزة",
+            "da": "Sluk alt lys, ventilatorer, aircondition og apparater"
+          },
+          {
+            "en": "Turn off the taps and close all windows",
+            "sw": "Funga mabomba na madirisha yote",
+            "it": "Chiudete i rubinetti e tutte le finestre",
+            "de": "Drehen Sie die Wasserhähne zu und schließen Sie alle Fenster",
+            "fr": "Fermez les robinets et toutes les fenêtres",
+            "nl": "Draai de kranen dicht en sluit alle ramen",
+            "ar": "أغلق الصنابير وجميع النوافذ",
+            "da": "Luk for vandhanerne og luk alle vinduer"
+          },
+          {
+            "en": "Put rubbish in the designated collection areas, with plastic, glass, aluminium and paper separated",
+            "sw": "Weka taka kwenye maeneo maalum ya kukusanyia, plastiki, kioo, alumini na karatasi zikiwa zimetenganishwa",
+            "it": "Portate i rifiuti nelle aree di raccolta designate, separando plastica, vetro, alluminio e carta",
+            "de": "Bringen Sie den Abfall getrennt nach Plastik, Glas, Aluminium und Papier zu den Sammelstellen",
+            "fr": "Déposez les déchets aux points de collecte prévus, en triant plastique, verre, aluminium et papier",
+            "nl": "Breng het afval naar de aangewezen inzamelplaatsen, met plastic, glas, aluminium en papier gescheiden",
+            "ar": "ضع النفايات في أماكن الجمع المخصصة، مع فصل البلاستيك والزجاج والألمنيوم والورق",
+            "da": "Læg affaldet ved de anviste opsamlingssteder, sorteret i plast, glas, aluminium og papir"
+          },
+          {
+            "en": "Empty the fridge of your food",
+            "sw": "Toa vyakula vyako vyote kwenye friji",
+            "it": "Svuotate il frigorifero dal vostro cibo",
+            "de": "Nehmen Sie Ihre Lebensmittel aus dem Kühlschrank",
+            "fr": "Videz le réfrigérateur de vos aliments",
+            "nl": "Haal uw eten uit de koelkast",
+            "ar": "أفرغ الثلاجة من طعامك",
+            "da": "Tøm køleskabet for jeres mad"
+          },
+          {
+            "en": "Leave used towels in the bathroom",
+            "sw": "Acha taulo zilizotumika bafuni",
+            "it": "Lasciate gli asciugamani usati in bagno",
+            "de": "Lassen Sie benutzte Handtücher im Bad",
+            "fr": "Laissez les serviettes utilisées dans la salle de bain",
+            "nl": "Laat gebruikte handdoeken in de badkamer achter",
+            "ar": "اترك المناشف المستعملة في الحمّام",
+            "da": "Efterlad brugte håndklæder på badeværelset"
+          },
+          {
+            "en": "Lock the doors and return the keys to the guest guardian",
+            "sw": "Funga milango na urudishe funguo kwa msimamizi wa wageni",
+            "it": "Chiudete le porte a chiave e restituite le chiavi al guest guardian",
+            "de": "Schließen Sie die Türen ab und geben Sie die Schlüssel dem Guest Guardian zurück",
+            "fr": "Fermez les portes à clé et rendez les clés au guest guardian",
+            "nl": "Sluit de deuren af en geef de sleutels terug aan de guest guardian",
+            "ar": "أقفل الأبواب وأعِد المفاتيح إلى مسؤول الضيوف",
+            "da": "Lås dørene og aflever nøglerne til guest guardian"
+          },
+          {
+            "en": "Let your host know you have left, and report any damage or breakages",
+            "sw": "Mjulishe mwenyeji wako kwamba umeondoka, na ripoti uharibifu wowote",
+            "it": "Avvisate l'host della partenza e segnalate eventuali danni o rotture",
+            "de": "Sagen Sie Ihrem Gastgeber Bescheid, dass Sie abgereist sind, und melden Sie Schäden oder Bruch",
+            "fr": "Prévenez votre hôte de votre départ et signalez tout dégât ou casse",
+            "nl": "Laat uw gastheer weten dat u vertrokken bent en meld eventuele schade of breuk",
+            "ar": "أبلغ مضيفك بمغادرتك وأخبره بأي أضرار أو كسور",
+            "da": "Giv jeres vært besked, når I er rejst, og meld eventuelle skader"
+          }
+        ]
+      }
+    ]
+  },
+  "see": {
+    "subtitle": {
+      "en": "Mambrui, Malindi and around",
+      "sw": "Mambrui, Malindi na maeneo jirani",
+      "it": "Mambrui, Malindi e dintorni",
+      "de": "Mambrui, Malindi und Umgebung",
+      "fr": "Mambrui, Malindi et alentours",
+      "nl": "Mambrui, Malindi en omgeving",
+      "ar": "مامبروي وماليندي وما حولهما",
+      "da": "Mambrui, Malindi og omegn"
+    },
+    "places": [
+      {
+        "id": "dunes",
+        "icon": "dunes",
+        "title": {
+          "en": "Mambrui Sand Dunes (Dubai Ndogo)",
+          "sw": "Matuta ya mchanga ya Mambrui (Dubai Ndogo)",
+          "it": "Dune di sabbia di Mambrui (Dubai Ndogo)",
+          "de": "Sanddünen von Mambrui (Dubai Ndogo)",
+          "fr": "Dunes de sable de Mambrui (Dubai Ndogo)",
+          "nl": "Zandduinen van Mambrui (Dubai Ndogo)",
+          "ar": "كثبان مامبروي الرملية (Dubai Ndogo)",
+          "da": "Klitterne ved Mambrui (Dubai Ndogo)"
+        },
+        "teaser": {
+          "en": "Golden sand dunes by the ocean",
+          "sw": "Matuta ya mchanga wa dhahabu kando ya bahari",
+          "it": "Dune di sabbia dorata sul mare",
+          "de": "Goldene Sanddünen am Meer",
+          "fr": "Dunes de sable doré au bord de l’océan",
+          "nl": "Gouden zandduinen aan de oceaan",
+          "ar": "كثبان رملية ذهبية على المحيط",
+          "da": "Gyldne klitter ved havet"
+        },
+        "sections": [],
+        "credit": "",
+        "text": {
+          "en": "Golden sand dunes by the ocean, near Dhahabu Village. Ask the guest guardian about the best way to get there. Check entry, guide and ride prices before you go, and agree on the cost before starting.",
+          "sw": "Matuta ya mchanga wa dhahabu kando ya bahari, karibu na Dhahabu Village. Muulize msimamizi wa wageni njia bora ya kufika huko. Angalia bei za kuingia, za mwongozaji na za kupanda kabla ya kwenda, na mkubaliane gharama kabla ya kuanza.",
+          "it": "Dune di sabbia dorata sul mare, vicino a Dhahabu Village. Chiedete al guest guardian il modo migliore per arrivarci. Informatevi sui prezzi di ingresso, guida e passeggiate prima di andare e concordate il costo prima di iniziare.",
+          "de": "Goldene Sanddünen am Meer, in der Nähe von Dhahabu Village. Fragen Sie den Guest Guardian nach dem besten Weg dorthin. Informieren Sie sich vorher über Eintritts-, Führungs- und Reitpreise und vereinbaren Sie den Preis, bevor es losgeht.",
+          "fr": "Des dunes de sable doré au bord de l’océan, près de Dhahabu Village. Demandez au guest guardian le meilleur moyen d’y aller. Renseignez-vous sur les prix d’entrée, de guide et de balade avant de partir, et convenez du prix avant de commencer.",
+          "nl": "Gouden zandduinen aan de oceaan, vlak bij Dhahabu Village. Vraag de guest guardian naar de beste manier om er te komen. Informeer vooraf naar de prijzen voor toegang, gids en ritten, en spreek de kosten af voordat u begint.",
+          "ar": "كثبان رملية ذهبية على المحيط، بالقرب من Dhahabu Village. اسأل مسؤول الضيوف عن أفضل طريقة للوصول. تحقّق من أسعار الدخول والمرشد والركوب قبل الذهاب، واتفق على التكلفة قبل البدء.",
+          "da": "Gyldne klitter ved havet, tæt på Dhahabu Village. Spørg guest guardian om den bedste vej derhen. Tjek priser på entré, guide og ture, før I tager af sted, og aftal prisen, inden I starter."
+        },
+        "map": "-3.078237,40.16028"
+      },
+      {
+        "id": "dunes-do",
+        "icon": "sun",
+        "title": {
+          "en": "What to do on the dunes",
+          "sw": "Cha kufanya kwenye matuta",
+          "it": "Cosa fare sulle dune",
+          "de": "Was man auf den Dünen unternehmen kann",
+          "fr": "Que faire sur les dunes",
+          "nl": "Wat te doen in de duinen",
+          "ar": "ماذا تفعل على الكثبان",
+          "da": "Hvad man kan lave på klitterne"
+        },
+        "teaser": {
+          "en": "Ridges, swimming, rides, photos, sundowners",
+          "sw": "Vilele, kuogelea, safari, picha, machweo",
+          "it": "Creste, nuoto, passeggiate, foto, aperitivo al tramonto",
+          "de": "Dünenkämme, Schwimmen, Ritte, Fotos, Sundowner",
+          "fr": "Crêtes, baignade, balades, photos, apéritif au coucher du soleil",
+          "nl": "Duinruggen, zwemmen, ritjes, foto’s, sundowners",
+          "ar": "قمم، سباحة، ركوب، صور، مشروبات الغروب",
+          "da": "Klitkamme, badning, ture, fotos, sundowners"
+        },
+        "sections": [
+          {
+            "items": [
+              {
+                "en": "Climb the ridges for wide views over the ocean",
+                "sw": "Panda vilele uone mandhari pana ya bahari",
+                "it": "Salite sulle creste per un ampio panorama sull’oceano",
+                "de": "Steigen Sie auf die Kämme für einen weiten Blick über den Ozean",
+                "fr": "Montez sur les crêtes pour une vue dégagée sur l’océan",
+                "nl": "Beklim de duinruggen voor een weids uitzicht over de oceaan",
+                "ar": "اصعد إلى القمم لإطلالات واسعة على المحيط",
+                "da": "Gå op på klitkammene for vid udsigt over havet"
+              },
+              {
+                "en": "Swim from the beach below. There is no lifeguard",
+                "sw": "Ogelea kwenye ufukwe ulio chini. Hakuna mlinzi wa waogeleaji",
+                "it": "Fate il bagno sulla spiaggia sottostante. Non c’è bagnino",
+                "de": "Baden Sie am Strand unterhalb. Es gibt keinen Rettungsschwimmer",
+                "fr": "Baignez-vous sur la plage en contrebas. Il n’y a pas de maître-nageur",
+                "nl": "Zwem vanaf het strand eronder. Er is geen badmeester",
+                "ar": "اسبح من الشاطئ في الأسفل. لا يوجد منقذ",
+                "da": "Bad fra stranden nedenfor. Der er ingen livredder"
+              },
+              {
+                "en": "Camel and horse rides. Agree the price before you start",
+                "sw": "Safari za ngamia na farasi. Kubalianeni bei kabla ya kuanza",
+                "it": "Passeggiate a cavallo e in cammello. Concordate il prezzo prima di partire",
+                "de": "Kamel- und Pferderitte. Vereinbaren Sie den Preis vor dem Start",
+                "fr": "Balades à dos de chameau et à cheval. Convenez du prix avant de partir",
+                "nl": "Kameel- en paardrijtochten. Spreek de prijs af voordat u begint",
+                "ar": "ركوب الجمال والخيول. اتفق على السعر قبل البدء",
+                "da": "Kamel- og rideture. Aftal prisen, før I starter"
+              },
+              {
+                "en": "The high ridges are the best photo spot, especially in late-afternoon light",
+                "sw": "Vilele vya juu ndio mahali bora pa kupiga picha, hasa kwenye mwanga wa alasiri",
+                "it": "Le creste più alte sono il punto migliore per le foto, soprattutto con la luce del tardo pomeriggio",
+                "de": "Die hohen Kämme sind der beste Fotospot, vor allem im Licht des späten Nachmittags",
+                "fr": "Les hautes crêtes sont le meilleur endroit pour les photos, surtout à la lumière de fin d’après-midi",
+                "nl": "De hoge duinruggen zijn de beste fotoplek, vooral in het licht van de late middag",
+                "ar": "القمم العالية أفضل مكان للتصوير، خاصة في ضوء آخر النهار",
+                "da": "De høje klitkamme er det bedste fotosted, især i eftermiddagslyset"
+              },
+              {
+                "en": "Stay for a sundowner as the sun goes down over the dunes",
+                "sw": "Baki upate kinywaji jua linapozama juu ya matuta",
+                "it": "Restate per un aperitivo mentre il sole tramonta sulle dune",
+                "de": "Bleiben Sie auf einen Sundowner, wenn die Sonne über den Dünen untergeht",
+                "fr": "Restez pour un verre pendant que le soleil se couche sur les dunes",
+                "nl": "Blijf voor een sundowner terwijl de zon ondergaat boven de duinen",
+                "ar": "ابقَ لتناول مشروب الغروب بينما تغيب الشمس فوق الكثبان",
+                "da": "Bliv til en sundowner, mens solen går ned over klitterne"
+              }
+            ]
+          }
+        ],
+        "credit": ""
+      },
+      {
+        "id": "sabaki",
+        "icon": "birds",
+        "title": {
+          "en": "Sabaki river mouth",
+          "sw": "Mlango wa mto Sabaki",
+          "it": "Foce del fiume Sabaki",
+          "de": "Mündung des Sabaki",
+          "fr": "Embouchure de la rivière Sabaki",
+          "nl": "Monding van de Sabaki",
+          "ar": "مصبّ نهر سباكي",
+          "da": "Sabaki-flodens udmunding"
+        },
+        "teaser": {
+          "en": "Birdwatching at low tide",
+          "sw": "Kutazama ndege maji yakiwa yamekupwa",
+          "it": "Birdwatching con la bassa marea",
+          "de": "Vogelbeobachtung bei Ebbe",
+          "fr": "Observation des oiseaux à marée basse",
+          "nl": "Vogels kijken bij eb",
+          "ar": "مراقبة الطيور عند الجَزر",
+          "da": "Fuglekig ved lavvande"
+        },
+        "sections": [
+          {
+            "items": [
+              {
+                "en": "Go at low tide, when the sandbanks are uncovered and the birds come in to feed",
+                "sw": "Nenda maji yakiwa yamekupwa, wakati fungu za mchanga ziko wazi na ndege huja kula",
+                "it": "Andate con la bassa marea, quando i banchi di sabbia emergono e gli uccelli arrivano a nutrirsi",
+                "de": "Kommen Sie bei Ebbe, wenn die Sandbänke frei liegen und die Vögel zum Fressen kommen",
+                "fr": "Allez-y à marée basse, quand les bancs de sable se découvrent et que les oiseaux viennent se nourrir",
+                "nl": "Ga bij eb, als de zandbanken droogvallen en de vogels komen eten",
+                "ar": "اذهب عند الجَزر، حين تنكشف الضفاف الرملية وتأتي الطيور لتتغذى",
+                "da": "Tag af sted ved lavvande, når sandbankerne kommer frem, og fuglene kommer for at æde"
+              },
+              {
+                "en": "Look for waders, gulls and terns",
+                "sw": "Tafuta ndege wa pwani, shakwe na membe",
+                "it": "Cercate trampolieri, gabbiani e sterne",
+                "de": "Halten Sie Ausschau nach Watvögeln, Möwen und Seeschwalben",
+                "fr": "Cherchez les limicoles, les goélands et les sternes",
+                "nl": "Let op steltlopers, meeuwen en sterns",
+                "ar": "ابحث عن الطيور الخوّاضة والنوارس وخطّافات البحر",
+                "da": "Kig efter vadefugle, måger og terner"
+              }
+            ]
+          }
+        ],
+        "credit": "",
+        "text": {
+          "en": "The Sabaki River mouth north of Malindi is a rich biodiversity hotspot, now enhanced by a new 450-metre boardwalk that supports birdwatching, ecotourism and conservation, offering visitors from The Art Hills easy access to mangroves, mudflats and wildlife.",
+          "sw": "Mlango wa mto Sabaki, kaskazini mwa Malindi, ni eneo lenye utajiri mkubwa wa viumbe hai, na sasa lina njia mpya ya mbao ya mita 450 inayosaidia utazamaji wa ndege, utalii wa kiikolojia na uhifadhi, ikiwapa wageni kutoka The Art Hills njia rahisi ya kufikia mikoko, matope ya pwani na wanyamapori.",
+          "it": "La foce del fiume Sabaki, a nord di Malindi, è un ricco hotspot di biodiversità, ora valorizzato da una nuova passerella di 450 metri che favorisce birdwatching, ecoturismo e conservazione e offre ai visitatori di The Art Hills un facile accesso a mangrovie, distese fangose e fauna selvatica.",
+          "de": "Die Mündung des Sabaki nördlich von Malindi ist ein artenreicher Hotspot der Biodiversität. Ein neuer, 450 Meter langer Holzsteg fördert Vogelbeobachtung, Ökotourismus und Naturschutz und bietet Besuchern von The Art Hills einfachen Zugang zu Mangroven, Watt und Tierwelt.",
+          "fr": "L’embouchure de la rivière Sabaki, au nord de Malindi, est un haut lieu de biodiversité, désormais doté d’une nouvelle passerelle de 450 mètres qui favorise l’observation des oiseaux, l’écotourisme et la conservation, et offre aux visiteurs de The Art Hills un accès facile aux mangroves, aux vasières et à la faune.",
+          "nl": "De monding van de Sabaki, ten noorden van Malindi, is een rijke biodiversiteitshotspot, nu met een nieuw vlonderpad van 450 meter voor vogels kijken, ecotoerisme en natuurbehoud. Bezoekers van The Art Hills komen zo gemakkelijk bij mangroven, slikken en wilde dieren.",
+          "ar": "يُعد مصب نهر سباكي شمال ماليندي بؤرة غنية بالتنوع الحيوي، وقد عُزّز الآن بممشى خشبي جديد بطول 450 متراً يدعم مراقبة الطيور والسياحة البيئية والحفاظ على الطبيعة، ويتيح لزوار The Art Hills وصولاً سهلاً إلى أشجار المانغروف والسهول الطينية والحياة البرية.",
+          "da": "Sabaki-flodens udmunding nord for Malindi er et rigt hotspot for biodiversitet, nu med en ny 450 meter lang gangbro, der støtter fuglekig, økoturisme og naturbevarelse og giver besøgende fra The Art Hills nem adgang til mangrover, mudderflader og dyreliv."
+        }
+      },
+      {
+        "id": "art-hill",
+        "icon": "sunset",
+        "title": {
+          "en": "The Art Hills",
+          "sw": "The Art Hills",
+          "it": "The Art Hills",
+          "de": "The Art Hills",
+          "fr": "The Art Hills",
+          "nl": "The Art Hills",
+          "ar": "The Art Hills",
+          "da": "The Art Hills"
+        },
+        "teaser": {
+          "en": "Art and nature on the Sabaki River",
+          "sw": "Sanaa na mazingira kando ya mto Sabaki",
+          "it": "Arte e natura sul fiume Sabaki",
+          "de": "Kunst und Natur am Sabaki",
+          "fr": "Art et nature au bord de la Sabaki",
+          "nl": "Kunst en natuur aan de Sabaki",
+          "ar": "فن وطبيعة على نهر سباكي",
+          "da": "Kunst og natur ved Sabaki-floden"
+        },
+        "sections": [
+          {
+            "items": [
+              {
+                "en": "Sundowners – coming soon",
+                "sw": "Machweo – inakuja hivi karibuni",
+                "it": "Aperitivo al tramonto – in arrivo",
+                "de": "Sundowner – demnächst",
+                "fr": "Coucher de soleil – bientôt",
+                "nl": "Sundowners – binnenkort",
+                "ar": "مشروبات الغروب – قريباً",
+                "da": "Sundowners – kommer snart"
+              }
+            ]
+          }
+        ],
+        "credit": "",
+        "text": {
+          "en": "A 20-acre art and nature venue on the banks of the Sabaki River near Malindi, combining contemporary art installations with nature.",
+          "sw": "Eneo la ekari 20 la sanaa na mazingira kwenye kingo za mto Sabaki karibu na Malindi, linalounganisha kazi za kisasa za sanaa na mazingira asilia.",
+          "it": "Uno spazio di 20 acri dedicato all’arte e alla natura sulle rive del fiume Sabaki, vicino a Malindi, che unisce installazioni di arte contemporanea e natura.",
+          "de": "Ein 20 Acre großer Ort für Kunst und Natur am Ufer des Sabaki bei Malindi, der zeitgenössische Kunstinstallationen mit der Natur verbindet.",
+          "fr": "Un lieu de 20 acres dédié à l’art et à la nature, sur les rives de la rivière Sabaki près de Malindi, qui associe installations d’art contemporain et nature.",
+          "nl": "Een kunst- en natuurlocatie van 20 acres aan de oevers van de Sabaki bij Malindi, waar hedendaagse kunstinstallaties en natuur samenkomen.",
+          "ar": "مساحة للفن والطبيعة تمتد على 20 فداناً على ضفاف نهر سباكي قرب ماليندي، تجمع بين أعمال الفن المعاصر والطبيعة.",
+          "da": "Et 20 acre stort kunst- og naturområde ved bredden af Sabaki-floden nær Malindi, der forener moderne kunstinstallationer med naturen."
+        }
+      },
+      {
+        "id": "cheshale",
+        "icon": "kite",
+        "title": {
+          "en": "Che Shale",
+          "sw": "Che Shale",
+          "it": "Che Shale",
+          "de": "Che Shale",
+          "fr": "Che Shale",
+          "nl": "Che Shale",
+          "ar": "Che Shale",
+          "da": "Che Shale"
+        },
+        "teaser": {
+          "en": "About 20–25 minutes north",
+          "sw": "Takriban dakika 20–25 kuelekea kaskazini",
+          "it": "Circa 20–25 minuti a nord",
+          "de": "Etwa 20–25 Minuten nördlich",
+          "fr": "À environ 20–25 minutes au nord",
+          "nl": "Ongeveer 20–25 minuten naar het noorden",
+          "ar": "على بُعد نحو 20–25 دقيقة شمالاً",
+          "da": "Ca. 20–25 minutter mod nord"
+        },
+        "sections": [
+          {
+            "fold": true,
+            "heading": {
+              "en": "Kitesurfing",
+              "sw": "Kuteleza kwa tiara (kitesurfing)",
+              "it": "Kitesurf",
+              "de": "Kitesurfen",
+              "fr": "Kitesurf",
+              "nl": "Kitesurfen",
+              "ar": "ركوب الأمواج بالطائرة الورقية",
+              "da": "Kitesurfing"
+            },
+            "text": {
+              "en": "Learn to kitesurf at Kenya's first kite school, established in 1999, on a quiet reef-protected bay.",
+              "sw": "Jifunze kitesurfing katika shule ya kwanza ya kite nchini Kenya, iliyoanzishwa mwaka 1999, kwenye ghuba tulivu iliyolindwa na miamba.",
+              "it": "Imparate il kitesurf nella prima scuola di kite del Kenya, fondata nel 1999, in una baia tranquilla protetta dalla barriera corallina.",
+              "de": "Lernen Sie Kitesurfen in Kenias erster Kiteschule, gegründet 1999, in einer ruhigen, riffgeschützten Bucht.",
+              "fr": "Apprenez le kitesurf dans la première école de kite du Kenya, fondée en 1999, dans une baie calme protégée par le récif.",
+              "nl": "Leer kitesurfen bij de eerste kiteschool van Kenia, opgericht in 1999, in een rustige baai die door het rif wordt beschermd.",
+              "ar": "تعلّم ركوب الأمواج بالطائرة الورقية في أول مدرسة لهذه الرياضة في كينيا، تأسست عام 1999، في خليج هادئ تحميه الشعاب المرجانية.",
+              "da": "Lær at kitesurfe på Kenyas første kiteskole, grundlagt i 1999, i en rolig bugt beskyttet af revet."
+            },
+            "items": [
+              {
+                "en": "Wind: June to September (all day, strongest from July) and mid-December to mid-April (usually afternoons)",
+                "sw": "Upepo: Juni hadi Septemba (siku nzima, mkali zaidi kuanzia Julai) na katikati ya Desemba hadi katikati ya Aprili (kwa kawaida mchana)",
+                "it": "Vento: da giugno a settembre (tutto il giorno, più forte da luglio) e da metà dicembre a metà aprile (di solito il pomeriggio)",
+                "de": "Wind: Juni bis September (ganztags, am stärksten ab Juli) und Mitte Dezember bis Mitte April (meist nachmittags)",
+                "fr": "Vent : de juin à septembre (toute la journée, plus fort à partir de juillet) et de mi-décembre à mi-avril (généralement l’après-midi)",
+                "nl": "Wind: juni tot september (de hele dag, het sterkst vanaf juli) en half december tot half april (meestal 's middags)",
+                "ar": "الرياح: من يونيو إلى سبتمبر (طوال اليوم، والأقوى من يوليو) ومن منتصف ديسمبر إلى منتصف أبريل (عادةً بعد الظهر)",
+                "da": "Vind: juni til september (hele dagen, kraftigst fra juli) og midt i december til midt i april (som regel om eftermiddagen)"
+              },
+              {
+                "en": "Beginner course: US$350 per person, 8–10 hours of one-to-one lessons over 3–4 days",
+                "sw": "Kozi ya wanaoanza: US$350 kwa mtu, saa 8–10 za masomo ya mtu mmoja mmoja kwa siku 3–4",
+                "it": "Corso principianti: 350 US$ a persona, 8–10 ore di lezioni individuali in 3–4 giorni",
+                "de": "Anfängerkurs: 350 US$ pro Person, 8–10 Stunden Einzelunterricht an 3–4 Tagen",
+                "fr": "Cours débutant : 350 US$ par personne, 8 à 10 heures de cours particuliers sur 3 à 4 jours",
+                "nl": "Beginnerscursus: US$ 350 per persoon, 8–10 uur privéles verdeeld over 3–4 dagen",
+                "ar": "دورة المبتدئين: 350 دولاراً أمريكياً للشخص، من 8 إلى 10 ساعات من الدروس الفردية على مدى 3–4 أيام",
+                "da": "Begynderkursus: 350 US$ pr. person, 8–10 timers eneundervisning over 3–4 dage"
+              },
+              {
+                "en": "Private coaching: US$50 per hour, one-to-one",
+                "sw": "Mafunzo binafsi: US$50 kwa saa, mtu mmoja mmoja",
+                "it": "Coaching privato: 50 US$ all’ora, individuale",
+                "de": "Privattraining: 50 US$ pro Stunde, Einzelunterricht",
+                "fr": "Coaching privé : 50 US$ de l’heure, en individuel",
+                "nl": "Privétraining: US$ 50 per uur, één-op-één",
+                "ar": "تدريب خاص: 50 دولاراً أمريكياً في الساعة، فردياً",
+                "da": "Privattræning: 50 US$ i timen, en-til-en"
+              },
+              {
+                "en": "You need to be able to swim",
+                "sw": "Unahitaji kujua kuogelea",
+                "it": "È necessario saper nuotare",
+                "de": "Sie müssen schwimmen können",
+                "fr": "Vous devez savoir nager",
+                "nl": "U moet kunnen zwemmen",
+                "ar": "يجب أن تجيد السباحة",
+                "da": "I skal kunne svømme"
+              },
+              {
+                "en": "Bring sunscreen, a hat, a UV-protective top and sunglasses you do not mind losing. A dry bag is useful",
+                "sw": "Beba mafuta ya kujikinga na jua, kofia, shati la kujikinga na miale ya UV na miwani ya jua usiyojali kupoteza. Mfuko usiopitisha maji unasaidia",
+                "it": "Portate crema solare, cappello, maglia con protezione UV e occhiali da sole che non vi dispiace perdere. Una sacca stagna è utile",
+                "de": "Bringen Sie Sonnencreme, einen Hut, ein UV-Shirt und eine Sonnenbrille mit, deren Verlust Sie verschmerzen können. Ein Dry Bag ist praktisch",
+                "fr": "Prévoyez de la crème solaire, un chapeau, un haut anti-UV et des lunettes de soleil que vous ne craignez pas de perdre. Un sac étanche est utile",
+                "nl": "Neem zonnebrand, een hoed, een UV-werend shirt en een zonnebril mee die u best kwijt mag raken. Een waterdichte tas is handig",
+                "ar": "أحضر واقي شمس وقبعة وقميصاً واقياً من الأشعة فوق البنفسجية ونظارة شمسية لا تمانع فقدانها. الحقيبة المقاومة للماء مفيدة",
+                "da": "Tag solcreme, hat, UV-trøje og solbriller med, som I ikke har noget imod at miste. En vandtæt taske er praktisk"
+              },
+              {
+                "en": "Book directly with Che Shale",
+                "sw": "Weka nafasi moja kwa moja na Che Shale",
+                "it": "Prenotate direttamente con Che Shale",
+                "de": "Buchen Sie direkt bei Che Shale",
+                "fr": "Réservez directement auprès de Che Shale",
+                "nl": "Boek rechtstreeks bij Che Shale",
+                "ar": "احجز مباشرة مع Che Shale",
+                "da": "Book direkte hos Che Shale"
+              }
+            ]
+          },
+          {
+            "fold": true,
+            "heading": {
+              "en": "Dhow and Snorkelling",
+              "sw": "Jahazi na kuzamia (snorkelling)",
+              "it": "Dhow e snorkeling",
+              "de": "Dhau und Schnorcheln",
+              "fr": "Boutre et snorkeling",
+              "nl": "Dhow en snorkelen",
+              "ar": "المركب الشراعي والغطس السطحي",
+              "da": "Dhow og snorkling"
+            },
+            "text": {
+              "en": "Sail on Sawa Sawa, a traditional dhow built in Mozambique and sailed to Che Shale. Available October to April.",
+              "sw": "Safiri kwa Sawa Sawa, jahazi la jadi lililojengwa Msumbiji na kusafirishwa hadi Che Shale. Linapatikana Oktoba hadi Aprili.",
+              "it": "Navigate su Sawa Sawa, un dhow tradizionale costruito in Mozambico e portato a vela fino a Che Shale. Disponibile da ottobre ad aprile.",
+              "de": "Segeln Sie auf der Sawa Sawa, einer traditionellen Dhau, die in Mosambik gebaut und nach Che Shale gesegelt wurde. Von Oktober bis April.",
+              "fr": "Naviguez à bord du Sawa Sawa, un boutre traditionnel construit au Mozambique et venu à la voile jusqu’à Che Shale. Disponible d’octobre à avril.",
+              "nl": "Zeil mee op de Sawa Sawa, een traditionele dhow die in Mozambique is gebouwd en naar Che Shale is gezeild. Van oktober tot april.",
+              "ar": "أبحِر على متن Sawa Sawa، مركب شراعي تقليدي بُني في موزمبيق وأُبحر به إلى Che Shale. متاح من أكتوبر إلى أبريل.",
+              "da": "Sejl med Sawa Sawa, en traditionel dhow bygget i Mozambique og sejlet til Che Shale. Fra oktober til april."
+            },
+            "items": [
+              {
+                "en": "Bay sail: 2–3 hours",
+                "sw": "Safari ya ghubani: saa 2–3",
+                "it": "Giro nella baia: 2–3 ore",
+                "de": "Segeltörn in der Bucht: 2–3 Stunden",
+                "fr": "Balade dans la baie : 2 à 3 heures",
+                "nl": "Zeiltocht in de baai: 2–3 uur",
+                "ar": "إبحار في الخليج: 2–3 ساعات",
+                "da": "Sejltur i bugten: 2–3 timer"
+              },
+              {
+                "en": "Full day: sail to the coral gardens for swimming and snorkelling, with a grilled seafood lunch cooked on board",
+                "sw": "Siku nzima: safiri hadi bustani za matumbawe kuogelea na kuzamia, pamoja na chakula cha mchana cha samaki wa kuchoma kinachopikwa chomboni",
+                "it": "Giornata intera: navigazione fino ai giardini di corallo per nuotare e fare snorkeling, con pranzo di pesce alla griglia cucinato a bordo",
+                "de": "Ganzer Tag: Fahrt zu den Korallengärten zum Schwimmen und Schnorcheln, mit gegrilltem Fisch und Meeresfrüchten, an Bord zubereitet",
+                "fr": "Journée complète : navigation jusqu’aux jardins de corail pour nager et faire du snorkeling, avec un déjeuner de fruits de mer grillés cuisinés à bord",
+                "nl": "Hele dag: zeilen naar de koraaltuinen om te zwemmen en snorkelen, met een lunch van gegrilde zeevruchten die aan boord wordt bereid",
+                "ar": "يوم كامل: إبحار إلى حدائق المرجان للسباحة والغطس السطحي، مع غداء من المأكولات البحرية المشوية يُطهى على متن المركب",
+                "da": "Hel dag: sejl ud til koralhaverne for at svømme og snorkle, med frokost af grillede skaldyr tilberedt om bord"
+              },
+              {
+                "en": "Contact Che Shale to check availability, prices and whether non-residents can book",
+                "sw": "Wasiliana na Che Shale kuthibitisha nafasi, bei na kama wasio wageni wa hoteli wanaweza kuweka nafasi",
+                "it": "Contattate Che Shale per verificare disponibilità, prezzi e se è possibile prenotare anche senza soggiornare da loro",
+                "de": "Fragen Sie bei Che Shale nach Verfügbarkeit, Preisen und ob auch Nicht-Hotelgäste buchen können",
+                "fr": "Contactez Che Shale pour vérifier les disponibilités, les prix et si les non-résidents peuvent réserver",
+                "nl": "Neem contact op met Che Shale over beschikbaarheid, prijzen en of niet-hotelgasten kunnen boeken",
+                "ar": "تواصل مع Che Shale للتحقق من المواعيد المتاحة والأسعار وما إذا كان بإمكان غير النزلاء الحجز",
+                "da": "Kontakt Che Shale for ledighed, priser og om ikke-gæster kan booke"
+              }
+            ]
+          }
+        ],
+        "phone": "+254 722 230 931",
+        "whatsapp": "+254 722 230 931",
+        "prefill": "Hello, I would like to ask about kitesurfing or a dhow trip at Che Shale.",
+        "links": [
+          {
+            "label": {
+              "en": "Kitesurfing details",
+              "sw": "Maelezo ya kitesurfing",
+              "it": "Dettagli kitesurf",
+              "de": "Infos zum Kitesurfen",
+              "fr": "Infos kitesurf",
+              "nl": "Info over kitesurfen",
+              "ar": "تفاصيل ركوب الأمواج بالطائرة الورقية",
+              "da": "Info om kitesurfing"
+            },
+            "url": "https://www.cheshale.com/kitesurfing"
+          },
+          {
+            "label": {
+              "en": "Dhow trips",
+              "sw": "Safari za jahazi",
+              "it": "Gite in dhow",
+              "de": "Dhau-Ausflüge",
+              "fr": "Sorties en boutre",
+              "nl": "Dhow-tochten",
+              "ar": "رحلات المركب الشراعي",
+              "da": "Dhow-ture"
+            },
+            "url": "https://www.cheshale.com/dhow-trip"
+          }
+        ],
+        "note": {
+          "en": "Prices and availability may change. Confirm before booking.",
+          "sw": "Bei na upatikanaji vinaweza kubadilika. Thibitisha kabla ya kuweka nafasi.",
+          "it": "Prezzi e disponibilità possono cambiare. Verificate prima di prenotare.",
+          "de": "Preise und Verfügbarkeit können sich ändern. Bitte vor der Buchung prüfen.",
+          "fr": "Les prix et disponibilités peuvent changer. Vérifiez avant de réserver.",
+          "nl": "Prijzen en beschikbaarheid kunnen veranderen. Controleer dit voordat u boekt.",
+          "ar": "قد تتغير الأسعار والمواعيد المتاحة. تأكّد قبل الحجز.",
+          "da": "Priser og ledighed kan ændre sig. Bekræft før booking."
+        },
+        "credit": ""
+      },
+      {
+        "id": "marine-park",
+        "icon": "fish",
+        "title": {
+          "en": "Malindi Marine National Park",
+          "sw": "Hifadhi ya Taifa ya Bahari ya Malindi",
+          "it": "Parco Nazionale Marino di Malindi",
+          "de": "Malindi Marine National Park",
+          "fr": "Parc national marin de Malindi",
+          "nl": "Malindi Marine National Park",
+          "ar": "متنزه ماليندي البحري الوطني",
+          "da": "Malindi Marine National Park"
+        },
+        "teaser": {
+          "en": "Boats from the jetty, early morning high tide",
+          "sw": "Boti kutoka gatini, asubuhi na mapema maji yakijaa",
+          "it": "Barche dal molo, al mattino presto con l’alta marea",
+          "de": "Boote ab dem Steg, früh morgens bei Flut",
+          "fr": "Bateaux depuis la jetée, tôt le matin à marée haute",
+          "nl": "Boten vanaf de steiger, vroeg in de ochtend bij vloed",
+          "ar": "قوارب من الرصيف، في الصباح الباكر عند المدّ",
+          "da": "Både fra anløbsbroen, tidligt om morgenen ved højvande"
+        },
+        "sections": [
+          {
+            "items": [
+              {
+                "en": "Boats leave from the jetty",
+                "sw": "Boti zinaondoka gatini",
+                "it": "Le barche partono dal molo",
+                "de": "Die Boote fahren am Steg ab",
+                "fr": "Les bateaux partent de la jetée",
+                "nl": "Boten vertrekken vanaf de steiger",
+                "ar": "تنطلق القوارب من الرصيف",
+                "da": "Bådene sejler fra anløbsbroen"
+              },
+              {
+                "en": "Go early in the morning at high tide",
+                "sw": "Nenda asubuhi na mapema maji yakiwa yamejaa",
+                "it": "Andate al mattino presto con l’alta marea",
+                "de": "Fahren Sie früh morgens bei Flut",
+                "fr": "Partez tôt le matin à marée haute",
+                "nl": "Ga 's ochtends vroeg bij vloed",
+                "ar": "اذهب في الصباح الباكر عند المدّ",
+                "da": "Tag af sted tidligt om morgenen ved højvande"
+              },
+              {
+                "en": "Agree the boat price before you set off",
+                "sw": "Kubalianeni bei ya boti kabla ya kuondoka",
+                "it": "Concordate il prezzo della barca prima di partire",
+                "de": "Vereinbaren Sie den Bootspreis vor der Abfahrt",
+                "fr": "Convenez du prix du bateau avant de partir",
+                "nl": "Spreek de prijs van de boot af voordat u vertrekt",
+                "ar": "اتفق على سعر القارب قبل الانطلاق",
+                "da": "Aftal prisen for båden, før I sejler"
+              }
+            ]
+          }
+        ],
+        "credit": ""
+      },
+      {
+        "id": "gede",
+        "icon": "ruins",
+        "title": {
+          "en": "Gede Ruins",
+          "sw": "Magofu ya Gede",
+          "it": "Rovine di Gede",
+          "de": "Ruinen von Gede",
+          "fr": "Ruines de Gede",
+          "nl": "Ruïnes van Gede",
+          "ar": "أطلال غيدي",
+          "da": "Gede-ruinerne"
+        },
+        "teaser": {
+          "en": "Morning, guided, two hours",
+          "sw": "Asubuhi, na mwongozaji, saa mbili",
+          "it": "Mattina, con guida, due ore",
+          "de": "Morgens, mit Führung, zwei Stunden",
+          "fr": "Le matin, avec un guide, deux heures",
+          "nl": "Ochtend, met gids, twee uur",
+          "ar": "صباحاً، مع مرشد، ساعتان",
+          "da": "Om morgenen, med guide, to timer"
+        },
+        "sections": [
+          {
+            "items": [
+              {
+                "en": "The ruins of an old Swahili town in the forest",
+                "sw": "Magofu ya mji wa kale wa Kiswahili ndani ya msitu",
+                "it": "Le rovine di un’antica città swahili nella foresta",
+                "de": "Die Ruinen einer alten Swahili-Stadt im Wald",
+                "fr": "Les ruines d’une ancienne ville swahilie dans la forêt",
+                "nl": "De ruïnes van een oude Swahili-stad in het bos",
+                "ar": "أطلال مدينة سواحلية قديمة في الغابة",
+                "da": "Ruinerne af en gammel swahiliby i skoven"
+              },
+              {
+                "en": "Go in the morning, when it is cooler",
+                "sw": "Nenda asubuhi, wakati kuna ubaridi zaidi",
+                "it": "Andate al mattino, quando fa più fresco",
+                "de": "Gehen Sie morgens, wenn es kühler ist",
+                "fr": "Allez-y le matin, quand il fait plus frais",
+                "nl": "Ga 's ochtends, als het koeler is",
+                "ar": "اذهب صباحاً حين يكون الجو ألطف",
+                "da": "Tag af sted om morgenen, når det er køligere"
+              },
+              {
+                "en": "Take a guide and allow about two hours",
+                "sw": "Chukua mwongozaji na tenga takriban saa mbili",
+                "it": "Prendete una guida e calcolate circa due ore",
+                "de": "Nehmen Sie einen Führer und planen Sie etwa zwei Stunden ein",
+                "fr": "Prenez un guide et prévoyez environ deux heures",
+                "nl": "Neem een gids en trek ongeveer twee uur uit",
+                "ar": "استعن بمرشد وخصّص نحو ساعتين",
+                "da": "Tag en guide med, og beregn cirka to timer"
+              }
+            ]
+          }
+        ],
+        "credit": ""
+      },
+      {
+        "id": "pillar",
+        "icon": "pillar",
+        "title": {
+          "en": "Vasco da Gama Pillar",
+          "sw": "Nguzo ya Vasco da Gama",
+          "it": "Colonna di Vasco da Gama",
+          "de": "Vasco-da-Gama-Säule",
+          "fr": "Pilier de Vasco de Gama",
+          "nl": "Zuil van Vasco da Gama",
+          "ar": "عمود فاسكو دا غاما",
+          "da": "Vasco da Gama-søjlen"
+        },
+        "teaser": {
+          "en": "Short stop on the seafront",
+          "sw": "Kituo kifupi ufukweni mwa bahari",
+          "it": "Breve sosta sul lungomare",
+          "de": "Kurzer Halt an der Uferpromenade",
+          "fr": "Courte halte sur le front de mer",
+          "nl": "Korte stop aan de boulevard",
+          "ar": "توقّف قصير على الواجهة البحرية",
+          "da": "Kort stop ved strandpromenaden"
+        },
+        "sections": [
+          {
+            "items": [
+              {
+                "en": "A stone pillar on the Malindi seafront, put up by Vasco da Gama in 1498",
+                "sw": "Nguzo ya mawe ufukweni mwa Malindi, iliyosimikwa na Vasco da Gama mwaka 1498",
+                "it": "Una colonna di pietra sul lungomare di Malindi, eretta da Vasco da Gama nel 1498",
+                "de": "Eine Steinsäule an der Uferpromenade von Malindi, 1498 von Vasco da Gama errichtet",
+                "fr": "Un pilier de pierre sur le front de mer de Malindi, érigé par Vasco de Gama en 1498",
+                "nl": "Een stenen zuil aan de boulevard van Malindi, opgericht door Vasco da Gama in 1498",
+                "ar": "عمود حجري على الواجهة البحرية في ماليندي، أقامه فاسكو دا غاما عام 1498",
+                "da": "En stensøjle på strandpromenaden i Malindi, rejst af Vasco da Gama i 1498"
+              },
+              {
+                "en": "A short stop",
+                "sw": "Kituo kifupi",
+                "it": "Una breve sosta",
+                "de": "Ein kurzer Halt",
+                "fr": "Une courte halte",
+                "nl": "Een korte stop",
+                "ar": "توقّف قصير",
+                "da": "Et kort stop"
+              }
+            ]
+          }
+        ],
+        "credit": ""
+      },
+      {
+        "id": "marafa",
+        "icon": "canyon",
+        "title": {
+          "en": "Marafa Hell's Kitchen",
+          "sw": "Marafa Hell's Kitchen (Nyari)",
+          "it": "Marafa Hell's Kitchen",
+          "de": "Marafa Hell's Kitchen",
+          "fr": "Marafa Hell's Kitchen",
+          "nl": "Marafa Hell's Kitchen",
+          "ar": "Marafa Hell's Kitchen (مطبخ الجحيم)",
+          "da": "Marafa Hell's Kitchen"
+        },
+        "teaser": {
+          "en": "Late afternoon with a guide",
+          "sw": "Alasiri, na mwongozaji",
+          "it": "Tardo pomeriggio, con una guida",
+          "de": "Später Nachmittag, mit Führer",
+          "fr": "En fin d’après-midi, avec un guide",
+          "nl": "Laat in de middag, met een gids",
+          "ar": "آخر النهار مع مرشد",
+          "da": "Sidst på eftermiddagen med guide"
+        },
+        "sections": [
+          {
+            "items": [
+              {
+                "en": "Deep sandstone canyons in red, orange and white, inland from Malindi",
+                "sw": "Korongo refu za mchanga-mawe zenye rangi nyekundu, machungwa na nyeupe, bara kutoka Malindi",
+                "it": "Profondi canyon di arenaria rossi, arancioni e bianchi, nell’entroterra di Malindi",
+                "de": "Tiefe Sandsteinschluchten in Rot, Orange und Weiß, im Hinterland von Malindi",
+                "fr": "Des canyons de grès profonds, rouges, orange et blancs, dans l’arrière-pays de Malindi",
+                "nl": "Diepe zandsteenkloven in rood, oranje en wit, in het binnenland van Malindi",
+                "ar": "أخاديد عميقة من الحجر الرملي بالأحمر والبرتقالي والأبيض، في الداخل غرب ماليندي",
+                "da": "Dybe sandstenskløfter i rødt, orange og hvidt inde i landet fra Malindi"
+              },
+              {
+                "en": "Go in the late afternoon, when the colours glow and the heat drops",
+                "sw": "Nenda alasiri, wakati rangi zinang’aa na joto linapungua",
+                "it": "Andate nel tardo pomeriggio, quando i colori si accendono e il caldo cala",
+                "de": "Kommen Sie am späten Nachmittag, wenn die Farben leuchten und die Hitze nachlässt",
+                "fr": "Allez-y en fin d’après-midi, quand les couleurs s’illuminent et que la chaleur retombe",
+                "nl": "Ga laat in de middag, als de kleuren gloeien en de hitte afneemt",
+                "ar": "اذهب في آخر النهار حين تتوهّج الألوان وتنخفض الحرارة",
+                "da": "Tag af sted sidst på eftermiddagen, når farverne gløder, og varmen aftager"
+              },
+              {
+                "en": "Go with a local guide",
+                "sw": "Nenda na mwongozaji wa eneo hilo",
+                "it": "Andate con una guida locale",
+                "de": "Gehen Sie mit einem lokalen Führer",
+                "fr": "Partez avec un guide local",
+                "nl": "Ga met een lokale gids",
+                "ar": "اذهب مع مرشد محلي",
+                "da": "Tag af sted med en lokal guide"
+              }
+            ]
+          }
+        ],
+        "credit": ""
+      },
+      {
+        "id": "watamu",
+        "icon": "turtle",
+        "title": {
+          "en": "Watamu and Mida Creek",
+          "sw": "Watamu na Mida Creek",
+          "it": "Watamu e Mida Creek",
+          "de": "Watamu und Mida Creek",
+          "fr": "Watamu et Mida Creek",
+          "nl": "Watamu en Mida Creek",
+          "ar": "واتامو وMida Creek",
+          "da": "Watamu og Mida Creek"
+        },
+        "teaser": {
+          "en": "Boardwalk, mangroves, turtle season",
+          "sw": "Njia ya mbao, mikoko, msimu wa kasa",
+          "it": "Passerella, mangrovie, stagione delle tartarughe",
+          "de": "Holzsteg, Mangroven, Schildkrötensaison",
+          "fr": "Passerelle, mangroves, saison des tortues",
+          "nl": "Vlonderpad, mangroven, schildpaddenseizoen",
+          "ar": "ممشى خشبي، ومانغروف، وموسم السلاحف",
+          "da": "Gangbro, mangrove, skildpaddesæson"
+        },
+        "sections": [
+          {
+            "items": [
+              {
+                "en": "Walk the boardwalk through the mangroves at Mida Creek",
+                "sw": "Tembea kwenye njia ya mbao kupitia mikoko huko Mida Creek",
+                "it": "Percorrete la passerella tra le mangrovie di Mida Creek",
+                "de": "Gehen Sie über den Holzsteg durch die Mangroven am Mida Creek",
+                "fr": "Parcourez la passerelle à travers les mangroves de Mida Creek",
+                "nl": "Loop over het vlonderpad door de mangroven bij Mida Creek",
+                "ar": "امشِ على الممشى الخشبي بين أشجار المانغروف في Mida Creek",
+                "da": "Gå ad gangbroen gennem mangroven ved Mida Creek"
+              },
+              {
+                "en": "Watamu turtle nesting usually peaks from May to August, with occasional nests at other times of year. Sightings are not guaranteed. Check with Local Ocean Conservation before planning a visit.",
+                "sw": "Kasa hutaga mayai Watamu hasa kuanzia Mei hadi Agosti, na mara chache nyakati nyingine za mwaka. Hakuna uhakika wa kuwaona. Wasiliana na Local Ocean Conservation kabla ya kupanga ziara.",
+                "it": "A Watamu la nidificazione delle tartarughe raggiunge di solito il picco da maggio ad agosto, con nidi occasionali in altri periodi dell’anno. Gli avvistamenti non sono garantiti. Informatevi presso Local Ocean Conservation prima di pianificare una visita.",
+                "de": "In Watamu erreicht die Eiablage der Meeresschildkröten meist von Mai bis August ihren Höhepunkt, gelegentlich gibt es auch zu anderen Jahreszeiten Nester. Sichtungen sind nicht garantiert. Erkundigen Sie sich bei Local Ocean Conservation, bevor Sie einen Besuch planen.",
+                "fr": "À Watamu, la ponte des tortues atteint généralement son pic de mai à août, avec quelques nids à d’autres périodes de l’année. Les observations ne sont pas garanties. Renseignez-vous auprès de Local Ocean Conservation avant de prévoir une visite.",
+                "nl": "In Watamu ligt het hoogtepunt van het nestelen van zeeschildpadden meestal tussen mei en augustus, met af en toe nesten in andere periodes van het jaar. Waarnemingen zijn niet gegarandeerd. Informeer bij Local Ocean Conservation voordat u een bezoek plant.",
+                "ar": "يبلغ تعشيش السلاحف في واتامو ذروته عادةً من مايو إلى أغسطس، مع أعشاش متفرقة في أوقات أخرى من السنة. رؤيتها غير مضمونة. تواصل مع Local Ocean Conservation قبل التخطيط لزيارة.",
+                "da": "I Watamu topper skildpaddernes æglægning som regel fra maj til august, med enkelte reder på andre tider af året. Det er ikke sikkert, at I ser dem. Spørg Local Ocean Conservation, før I planlægger et besøg."
+              }
+            ]
+          }
+        ],
+        "credit": ""
+      },
+      {
+        "id": "water",
+        "icon": "sail",
+        "title": {
+          "en": "On the water",
+          "sw": "Majini",
+          "it": "In acqua",
+          "de": "Auf dem Wasser",
+          "fr": "Sur l’eau",
+          "nl": "Op het water",
+          "ar": "على الماء",
+          "da": "På vandet"
+        },
+        "teaser": {
+          "en": "Fishing charters, sunset dhow, kitesurfing",
+          "sw": "Uvuvi wa kukodi, jahazi la machweo, kitesurfing",
+          "it": "Pesca d’altura, dhow al tramonto, kitesurf",
+          "de": "Angeltouren, Dhau bei Sonnenuntergang, Kitesurfen",
+          "fr": "Pêche en mer, boutre au coucher du soleil, kitesurf",
+          "nl": "Visuitstapjes, dhow bij zonsondergang, kitesurfen",
+          "ar": "رحلات صيد، ومركب شراعي عند الغروب، وركوب الأمواج بالطائرة الورقية",
+          "da": "Fisketure, dhow ved solnedgang, kitesurfing"
+        },
+        "sections": [
+          {
+            "items": [
+              {
+                "en": "Fishing charters at Che Shale",
+                "sw": "Safari za uvuvi za kukodi huko Che Shale",
+                "it": "Uscite di pesca a Che Shale",
+                "de": "Angeltouren in Che Shale",
+                "fr": "Sorties de pêche à Che Shale",
+                "nl": "Visuitstapjes bij Che Shale",
+                "ar": "رحلات صيد مستأجرة في Che Shale",
+                "da": "Fisketure ved Che Shale"
+              },
+              {
+                "en": "Sunset dhow trips at Che Shale",
+                "sw": "Safari za jahazi wakati wa machweo huko Che Shale",
+                "it": "Gite in dhow al tramonto a Che Shale",
+                "de": "Dhau-Fahrten bei Sonnenuntergang in Che Shale",
+                "fr": "Sorties en boutre au coucher du soleil à Che Shale",
+                "nl": "Dhow-tochten bij zonsondergang bij Che Shale",
+                "ar": "رحلات بالمركب الشراعي عند الغروب في Che Shale",
+                "da": "Dhow-ture ved solnedgang ved Che Shale"
+              },
+              {
+                "en": "Kitesurfing at Che Shale (see above)",
+                "sw": "Kitesurfing huko Che Shale (tazama juu)",
+                "it": "Kitesurf a Che Shale (vedi sopra)",
+                "de": "Kitesurfen in Che Shale (siehe oben)",
+                "fr": "Kitesurf à Che Shale (voir plus haut)",
+                "nl": "Kitesurfen bij Che Shale (zie boven)",
+                "ar": "ركوب الأمواج بالطائرة الورقية في Che Shale (انظر أعلاه)",
+                "da": "Kitesurfing ved Che Shale (se ovenfor)"
+              },
+              {
+                "en": "Agree the price before you set off",
+                "sw": "Kubalianeni bei kabla ya kuondoka",
+                "it": "Concordate il prezzo prima di partire",
+                "de": "Vereinbaren Sie den Preis vor der Abfahrt",
+                "fr": "Convenez du prix avant de partir",
+                "nl": "Spreek de prijs af voordat u vertrekt",
+                "ar": "اتفق على السعر قبل الانطلاق",
+                "da": "Aftal prisen, før I tager af sted"
+              }
+            ]
+          }
+        ],
+        "credit": ""
+      },
+      {
+        "type": "heading",
+        "id": "local-experiences",
+        "title": {
+          "en": "Local Experiences",
+          "sw": "Uzoefu wa kienyeji",
+          "it": "Esperienze locali",
+          "de": "Lokale Erlebnisse",
+          "fr": "Expériences locales",
+          "nl": "Lokale belevenissen",
+          "ar": "تجارب محلية",
+          "da": "Lokale oplevelser"
+        }
+      },
+      {
+        "id": "serena",
+        "icon": "compass",
+        "title": {
+          "en": "Un'Italiana a Watamu",
+          "sw": "Un'Italiana a Watamu",
+          "it": "Un'Italiana a Watamu",
+          "de": "Un'Italiana a Watamu",
+          "fr": "Un'Italiana a Watamu",
+          "nl": "Un'Italiana a Watamu",
+          "ar": "Un'Italiana a Watamu",
+          "da": "Un'Italiana a Watamu"
+        },
+        "teaser": {
+          "en": "Excursions with Serena",
+          "sw": "Matembezi na Serena",
+          "it": "Escursioni con Serena",
+          "de": "Ausflüge mit Serena",
+          "fr": "Excursions avec Serena",
+          "nl": "Uitstapjes met Serena",
+          "ar": "رحلات مع Serena",
+          "da": "Udflugter med Serena"
+        },
+        "text": {
+          "en": "Interested in local experiences? Contact Serena directly to ask about her excursions, prices and availability.",
+          "sw": "Ungependa uzoefu wa kienyeji? Wasiliana na Serena moja kwa moja kuuliza kuhusu matembezi yake, bei na nafasi zilizopo.",
+          "it": "Vi interessano le esperienze locali? Contattate direttamente Serena per chiedere delle sue escursioni, dei prezzi e della disponibilità.",
+          "de": "Interesse an lokalen Erlebnissen? Kontaktieren Sie Serena direkt und fragen Sie nach ihren Ausflügen, Preisen und freien Terminen.",
+          "fr": "Envie d’expériences locales ? Contactez directement Serena pour vous renseigner sur ses excursions, ses prix et ses disponibilités.",
+          "nl": "Interesse in lokale belevenissen? Neem rechtstreeks contact op met Serena voor haar uitstapjes, prijzen en beschikbaarheid.",
+          "ar": "مهتم بالتجارب المحلية؟ تواصل مع Serena مباشرة للسؤال عن رحلاتها وأسعارها ومواعيدها المتاحة.",
+          "da": "Interesseret i lokale oplevelser? Kontakt Serena direkte og spørg om hendes udflugter, priser og ledige datoer."
+        },
+        "website": "https://www.unitalianaawatamu.com/",
+        "contactName": "Serena",
+        "whatsapp": "",
+        "prefill": "Hello Serena, I found you in my guest guide. I would like to know more about your excursions.",
+        "note": {
+          "en": "The website is in Italian.",
+          "sw": "Tovuti iko kwa Kiitaliano.",
+          "it": "Il sito è in italiano.",
+          "de": "Die Website ist auf Italienisch.",
+          "fr": "Le site est en italien.",
+          "nl": "De website is in het Italiaans.",
+          "ar": "الموقع باللغة الإيطالية.",
+          "da": "Hjemmesiden er på italiensk."
+        },
+        "sections": [],
+        "credit": ""
+      }
+    ],
+    "goingOutTitle": {
+      "en": "Going out",
+      "sw": "Ukitoka nje",
+      "it": "Quando uscite",
+      "de": "Unterwegs",
+      "fr": "En sortie",
+      "nl": "Op pad",
+      "ar": "عند الخروج",
+      "da": "Når I tager ud"
+    },
+    "goingOut": [
+      {
+        "en": "Carry cash",
+        "sw": "Beba pesa taslimu",
+        "it": "Portate contanti",
+        "de": "Nehmen Sie Bargeld mit",
+        "fr": "Prévoyez de l’argent liquide",
+        "nl": "Neem contant geld mee",
+        "ar": "احمل نقوداً",
+        "da": "Hav kontanter med"
+      },
+      {
+        "en": "Use reef-safe sunscreen",
+        "sw": "Tumia mafuta ya jua yasiyodhuru matumbawe",
+        "it": "Usate una crema solare che rispetti la barriera corallina",
+        "de": "Verwenden Sie riffverträgliche Sonnencreme",
+        "fr": "Utilisez une crème solaire respectueuse des récifs",
+        "nl": "Gebruik rifvriendelijke zonnebrand",
+        "ar": "استخدم واقي شمس آمناً للشعاب المرجانية",
+        "da": "Brug revvenlig solcreme"
+      },
+      {
+        "en": "Go early or late, not in the midday heat",
+        "sw": "Toka mapema au jioni, si wakati wa joto la mchana",
+        "it": "Uscite presto o tardi, non nel caldo di mezzogiorno",
+        "de": "Gehen Sie früh oder spät los, nicht in der Mittagshitze",
+        "fr": "Sortez tôt ou tard, pas sous la chaleur de midi",
+        "nl": "Ga vroeg of laat, niet in de middaghitte",
+        "ar": "اخرج مبكراً أو متأخراً، لا في حرّ الظهيرة",
+        "da": "Tag af sted tidligt eller sent, ikke i middagsheden"
+      },
+      {
+        "en": "Tell us where you are going",
+        "sw": "Tujulishe unakokwenda",
+        "it": "Diteci dove andate",
+        "de": "Sagen Sie uns, wohin Sie gehen",
+        "fr": "Dites-nous où vous allez",
+        "nl": "Laat ons weten waar u naartoe gaat",
+        "ar": "أخبرنا إلى أين أنت ذاهب",
+        "da": "Fortæl os, hvor I tager hen"
+      },
+      {
+        "en": "Agree prices first",
+        "sw": "Kubalianeni bei kwanza",
+        "it": "Concordate prima i prezzi",
+        "de": "Vereinbaren Sie zuerst die Preise",
+        "fr": "Convenez des prix d’abord",
+        "nl": "Spreek eerst de prijs af",
+        "ar": "اتفق على الأسعار أولاً",
+        "da": "Aftal prisen først"
+      }
+    ]
+  },
+  "restaurants": {
+    "subtitle": {
+      "en": "Mambrui and Malindi",
+      "sw": "Mambrui na Malindi",
+      "it": "Mambrui e Malindi",
+      "de": "Mambrui und Malindi",
+      "fr": "Mambrui et Malindi",
+      "nl": "Mambrui en Malindi",
+      "ar": "مامبروي وماليندي",
+      "da": "Mambrui og Malindi"
+    },
+    "groups": [
+      {
+        "heading": {
+          "en": "Mambrui",
+          "sw": "Mambrui",
+          "it": "Mambrui",
+          "de": "Mambrui",
+          "fr": "Mambrui",
+          "nl": "Mambrui",
+          "ar": "Mambrui",
+          "da": "Mambrui"
+        },
+        "places": [
+          {
+            "name": {
+              "en": "Che Shale Restaurant & Bar",
+              "sw": "Che Shale Restaurant & Bar",
+              "it": "Che Shale Restaurant & Bar",
+              "de": "Che Shale Restaurant & Bar",
+              "fr": "Che Shale Restaurant & Bar",
+              "nl": "Che Shale Restaurant & Bar",
+              "ar": "Che Shale Restaurant & Bar",
+              "da": "Che Shale Restaurant & Bar"
+            },
+            "text": {
+              "en": "Mambrui, 25 min north. Crab farm, grilled snapper, sand underfoot. Day visitors welcome; lunch, weekdays only. Book the day before.",
+              "sw": "Mambrui, dakika 25 kuelekea kaskazini. Shamba la kaa, samaki aina ya snapper wa kuchoma, mchanga chini ya miguu. Wageni wa mchana wanakaribishwa; chakula cha mchana, siku za kazi pekee. Weka nafasi siku moja kabla.",
+              "it": "Mambrui, 25 minuti a nord. Allevamento di granchi, pagro alla griglia, sabbia sotto i piedi. Ospiti di giornata benvenuti; solo pranzo, nei giorni feriali. Prenotate il giorno prima.",
+              "de": "Mambrui, 25 Minuten nördlich. Krabbenfarm, gegrillter Schnapper, Sand unter den Füßen. Tagesgäste willkommen; nur Mittagessen, werktags. Einen Tag vorher reservieren.",
+              "fr": "Mambrui, à 25 minutes au nord. Élevage de crabes, vivaneau grillé, les pieds dans le sable. Visiteurs à la journée bienvenus ; déjeuner uniquement, en semaine. Réservez la veille.",
+              "nl": "Mambrui, 25 minuten naar het noorden. Krabbenkwekerij, gegrilde snapper, zand onder je voeten. Dagbezoekers welkom; alleen lunch, op werkdagen. Reserveer een dag van tevoren.",
+              "ar": "مامبروي، على بُعد 25 دقيقة شمالاً. مزرعة سلطعون، وسمك النهّاش المشوي، والرمل تحت قدميك. الزوار النهاريون مرحَّب بهم؛ غداء فقط، أيام الأسبوع. احجز قبل يوم.",
+              "da": "Mambrui, 25 min. mod nord. Krabbefarm, grillet snapper, sand under fødderne. Dagsgæster er velkomne; kun frokost, på hverdage. Book dagen før."
+            },
+            "credit": "",
+            "phone": "+254 722 230 931"
+          }
+        ]
+      },
+      {
+        "heading": {
+          "en": "Malindi – casual and Swahili",
+          "sw": "Malindi – vya kawaida na vya Kiswahili",
+          "it": "Malindi – informale e swahili",
+          "de": "Malindi – locker und Swahili-Küche",
+          "fr": "Malindi – simple et swahili",
+          "nl": "Malindi – ongedwongen en Swahili",
+          "ar": "ماليندي – أماكن بسيطة ومطبخ سواحلي",
+          "da": "Malindi – afslappet og swahili"
+        },
+        "places": [
+          {
+            "name": {
+              "en": "Seafront Swahili Dishes",
+              "sw": "Seafront Swahili Dishes",
+              "it": "Seafront Swahili Dishes",
+              "de": "Seafront Swahili Dishes",
+              "fr": "Seafront Swahili Dishes",
+              "nl": "Seafront Swahili Dishes",
+              "ar": "Seafront Swahili Dishes",
+              "da": "Seafront Swahili Dishes"
+            },
+            "text": {
+              "en": "Silversand Road. Biryani and pilau. 6:30 am – 11 pm",
+              "sw": "Barabara ya Silversand. Biriani na pilau. 6:30 asubuhi – 5:00 usiku (11 pm)",
+              "it": "Silversand Road. Biryani e pilau. 6:30–23:00",
+              "de": "Silversand Road. Biryani und Pilau. 6:30–23:00 Uhr",
+              "fr": "Silversand Road. Biryani et pilau. 6 h 30–23 h",
+              "nl": "Silversand Road. Biryani en pilau. 6.30–23.00 uur",
+              "ar": "طريق Silversand. برياني وبيلاو. من 6:30 صباحاً حتى 11 مساءً",
+              "da": "Silversand Road. Biryani og pilau. Kl. 6.30–23"
+            },
+            "credit": ""
+          },
+          {
+            "name": {
+              "en": "Maasai Malindian Beach Restaurant",
+              "sw": "Maasai Malindian Beach Restaurant",
+              "it": "Maasai Malindian Beach Restaurant",
+              "de": "Maasai Malindian Beach Restaurant",
+              "fr": "Maasai Malindian Beach Restaurant",
+              "nl": "Maasai Malindian Beach Restaurant",
+              "ar": "Maasai Malindian Beach Restaurant",
+              "da": "Maasai Malindian Beach Restaurant"
+            },
+            "text": {
+              "en": "Bahuniani Lane, off Casuarina Road. Swahili and Italian on the sand, upstairs terrace over the ocean.",
+              "sw": "Bahuniani Lane, karibu na barabara ya Casuarina. Vyakula vya Kiswahili na Kiitaliano mchangani, na roshani ya juu inayotazama bahari.",
+              "it": "Bahuniani Lane, traversa di Casuarina Road. Cucina swahili e italiana sulla sabbia, terrazza al piano superiore sull’oceano.",
+              "de": "Bahuniani Lane, abseits der Casuarina Road. Swahili- und italienische Küche im Sand, Dachterrasse über dem Ozean.",
+              "fr": "Bahuniani Lane, près de Casuarina Road. Cuisine swahilie et italienne les pieds dans le sable, terrasse à l’étage face à l’océan.",
+              "nl": "Bahuniani Lane, bij Casuarina Road. Swahili en Italiaans in het zand, terras op de bovenverdieping met uitzicht op de oceaan.",
+              "ar": "Bahuniani Lane، بالقرب من طريق Casuarina. مأكولات سواحلية وإيطالية على الرمل، وشرفة علوية تطل على المحيط.",
+              "da": "Bahuniani Lane, ved Casuarina Road. Swahili og italiensk med fødderne i sandet, terrasse på første sal ud over havet."
+            },
+            "credit": ""
+          },
+          {
+            "name": {
+              "en": "Kilili Beach at Kilili Baharini",
+              "sw": "Kilili Beach at Kilili Baharini",
+              "it": "Kilili Beach at Kilili Baharini",
+              "de": "Kilili Beach at Kilili Baharini",
+              "fr": "Kilili Beach at Kilili Baharini",
+              "nl": "Kilili Beach at Kilili Baharini",
+              "ar": "Kilili Beach at Kilili Baharini",
+              "da": "Kilili Beach at Kilili Baharini"
+            },
+            "text": {
+              "en": "On the waterfront, for the evening",
+              "sw": "Kando ya bahari, kwa jioni",
+              "it": "Sul lungomare, per la sera",
+              "de": "Am Wasser, für den Abend",
+              "fr": "Au bord de l’eau, pour le soir",
+              "nl": "Aan het water, voor de avond",
+              "ar": "على الواجهة البحرية، للسهرة",
+              "da": "Ved vandet, til aftenen"
+            },
+            "credit": ""
+          },
+          {
+            "name": {
+              "en": "Bar Bar Restaurant & Pizzeria",
+              "sw": "Bar Bar Restaurant & Pizzeria",
+              "it": "Bar Bar Restaurant & Pizzeria",
+              "de": "Bar Bar Restaurant & Pizzeria",
+              "fr": "Bar Bar Restaurant & Pizzeria",
+              "nl": "Bar Bar Restaurant & Pizzeria",
+              "ar": "Bar Bar Restaurant & Pizzeria",
+              "da": "Bar Bar Restaurant & Pizzeria"
+            },
+            "text": {
+              "en": "Sabaki Centre, Malindi Casino, Lamu Road. Brick-oven pizza, seafood platters, bar, live bands Tuesdays. Open from 6:30am, kitchen to 10:30pm. Loud and slow – go for the pizza, book on music nights.",
+              "sw": "Sabaki Centre, Malindi Casino, barabara ya Lamu. Piza ya tanuri la matofali, sahani za vyakula vya baharini, baa, bendi za moja kwa moja Jumanne. Hufunguliwa kuanzia 6:30 asubuhi, jikoni hadi 10:30 usiku. Kelele na huduma ya polepole – nenda kwa ajili ya piza, weka nafasi usiku wa muziki.",
+              "it": "Sabaki Centre, Malindi Casino, Lamu Road. Pizza nel forno a legna, piatti di pesce, bar, musica dal vivo il martedì. Aperto dalle 6:30, cucina fino alle 22:30. Rumoroso e lento: andateci per la pizza e prenotate nelle serate musicali.",
+              "de": "Sabaki Centre, Malindi Casino, Lamu Road. Pizza aus dem Steinofen, Meeresfrüchteplatten, Bar, dienstags Livebands. Geöffnet ab 6:30 Uhr, Küche bis 22:30 Uhr. Laut und langsam – gehen Sie wegen der Pizza hin und reservieren Sie an Musikabenden.",
+              "fr": "Sabaki Centre, Malindi Casino, Lamu Road. Pizza au four à briques, plateaux de fruits de mer, bar, concerts le mardi. Ouvert dès 6 h 30, cuisine jusqu’à 22 h 30. Bruyant et lent : allez-y pour la pizza et réservez les soirs de musique.",
+              "nl": "Sabaki Centre, Malindi Casino, Lamu Road. Pizza uit de steenoven, zeevruchtenschotels, bar, livebands op dinsdag. Open vanaf 6.30 uur, keuken tot 22.30 uur. Luid en traag – ga voor de pizza, reserveer op muziekavonden.",
+              "ar": "Sabaki Centre، Malindi Casino، طريق لامو. بيتزا من الفرن الحجري، وأطباق مأكولات بحرية، وبار، وفرق موسيقية حيّة كل ثلاثاء. يفتح من 6:30 صباحاً، والمطبخ حتى 10:30 مساءً. صاخب والخدمة بطيئة – اذهب من أجل البيتزا، واحجز في ليالي الموسيقى.",
+              "da": "Sabaki Centre, Malindi Casino, Lamu Road. Pizza fra stenovn, fiske- og skaldyrsfade, bar, livemusik om tirsdagen. Åbent fra kl. 6.30, køkkenet til kl. 22.30. Højlydt og langsomt – kom for pizzaen, og book på musikaftener."
+            },
+            "credit": "",
+            "phone": "+254 743 898575"
+          },
+          {
+            "name": {
+              "en": "Baby Marrow",
+              "sw": "Baby Marrow",
+              "it": "Baby Marrow",
+              "de": "Baby Marrow",
+              "fr": "Baby Marrow",
+              "nl": "Baby Marrow",
+              "ar": "Baby Marrow",
+              "da": "Baby Marrow"
+            },
+            "text": {
+              "en": "An Italian restaurant and pizzeria on Silversands Road in Malindi, with pizza, pasta and seafood.",
+              "sw": "Mkahawa wa Kiitaliano na piza kwenye barabara ya Silversands huko Malindi, wenye piza, pasta na vyakula vya baharini.",
+              "it": "Ristorante italiano e pizzeria su Silversands Road a Malindi, con pizza, pasta e pesce.",
+              "de": "Italienisches Restaurant und Pizzeria an der Silversands Road in Malindi, mit Pizza, Pasta und Meeresfrüchten.",
+              "fr": "Restaurant italien et pizzeria sur Silversands Road à Malindi : pizzas, pâtes et fruits de mer.",
+              "nl": "Een Italiaans restaurant en pizzeria aan Silversands Road in Malindi, met pizza, pasta en zeevruchten.",
+              "ar": "مطعم إيطالي وبيتزا على طريق Silversands في ماليندي، يقدّم البيتزا والمعكرونة والمأكولات البحرية.",
+              "da": "En italiensk restaurant og pizzeria på Silversands Road i Malindi med pizza, pasta og skaldyr."
+            },
+            "credit": "",
+            "phone": "+254 700 766 704"
+          }
+        ]
+      },
+      {
+        "heading": {
+          "en": "Malindi – proper dinners",
+          "sw": "Malindi – chakula cha jioni cha hadhi",
+          "it": "Malindi – cene raffinate",
+          "de": "Malindi – gehobenes Abendessen",
+          "fr": "Malindi – dîners raffinés",
+          "nl": "Malindi – uitgebreid dineren",
+          "ar": "ماليندي – عشاء راقٍ",
+          "da": "Malindi – rigtige middage"
+        },
+        "places": [
+          {
+            "name": {
+              "en": "Jahazi Marine Club",
+              "sw": "Jahazi Marine Club",
+              "it": "Jahazi Marine Club",
+              "de": "Jahazi Marine Club",
+              "fr": "Jahazi Marine Club",
+              "nl": "Jahazi Marine Club",
+              "ar": "Jahazi Marine Club",
+              "da": "Jahazi Marine Club"
+            },
+            "text": {
+              "en": "Terrace on the dhow harbour, serving the day's catch. Lunch preferred. Book ahead",
+              "sw": "Roshani kwenye bandari ya majahazi, samaki wa siku hiyo. Chakula cha mchana kinapendekezwa. Weka nafasi mapema",
+              "it": "Terrazza sul porto dei dhow, con il pescato del giorno. Meglio a pranzo. Prenotate",
+              "de": "Terrasse am Dhau-Hafen mit dem Fang des Tages. Am besten mittags. Reservieren Sie vorab",
+              "fr": "Terrasse sur le port des boutres, avec la pêche du jour. De préférence le midi. Réservez",
+              "nl": "Terras aan de dhow-haven, met de vangst van de dag. Bij voorkeur lunch. Reserveer vooraf",
+              "ar": "شرفة على ميناء المراكب الشراعية، تقدّم صيد اليوم. يُفضَّل الغداء. احجز مسبقاً",
+              "da": "Terrasse ved dhow-havnen med dagens fangst. Helst til frokost. Book i forvejen"
+            },
+            "credit": ""
+          },
+          {
+            "name": {
+              "en": "Lost Beach Club",
+              "sw": "Lost Beach Club",
+              "it": "Lost Beach Club",
+              "de": "Lost Beach Club",
+              "fr": "Lost Beach Club",
+              "nl": "Lost Beach Club",
+              "ar": "Lost Beach Club",
+              "da": "Lost Beach Club"
+            },
+            "text": {
+              "en": "Malindi Bay, entrance opposite the police station. Pool, sushi bar, fish-led menu, DJs. Saturday beach party and Friday kebab night. Reserve for Saturday.",
+              "sw": "Ghuba ya Malindi, lango lake liko mkabala na kituo cha polisi. Bwawa la kuogelea, baa ya sushi, menyu ya samaki, ma-DJ. Sherehe ya ufukweni Jumamosi na usiku wa kebabu Ijumaa. Weka nafasi kwa Jumamosi.",
+              "it": "Baia di Malindi, ingresso di fronte alla stazione di polizia. Piscina, sushi bar, menù a base di pesce, DJ. Beach party il sabato e serata kebab il venerdì. Prenotate per il sabato.",
+              "de": "Malindi Bay, Eingang gegenüber der Polizeiwache. Pool, Sushi-Bar, fischbetonte Karte, DJs. Samstags Strandparty, freitags Kebab-Abend. Für Samstag reservieren.",
+              "fr": "Baie de Malindi, entrée en face du commissariat. Piscine, bar à sushis, carte axée sur le poisson, DJ. Beach party le samedi et soirée kebab le vendredi. Réservez pour le samedi.",
+              "nl": "Malindi Bay, ingang tegenover het politiebureau. Zwembad, sushibar, menu met veel vis, dj's. Strandfeest op zaterdag en kebabavond op vrijdag. Reserveer voor zaterdag.",
+              "ar": "خليج ماليندي، المدخل مقابل مركز الشرطة. مسبح، وبار سوشي، وقائمة تركّز على السمك، ومنسّقو موسيقى. حفلة شاطئية يوم السبت وليلة كباب يوم الجمعة. احجز ليوم السبت.",
+              "da": "Malindi Bay, indgang over for politistationen. Pool, sushibar, menu med fokus på fisk, DJ's. Strandfest om lørdagen og kebabaften om fredagen. Reserver til lørdag."
+            },
+            "credit": "",
+            "phone": "0759 222 666"
+          },
+          {
+            "name": {
+              "en": "Sapori",
+              "sw": "Sapori",
+              "it": "Sapori",
+              "de": "Sapori",
+              "fr": "Sapori",
+              "nl": "Sapori",
+              "ar": "Sapori",
+              "da": "Sapori"
+            },
+            "text": {
+              "en": "Italian under the baobabs on Lamu Road. Book ahead",
+              "sw": "Vyakula vya Kiitaliano chini ya mibuyu kwenye barabara ya Lamu. Weka nafasi mapema",
+              "it": "Cucina italiana sotto i baobab su Lamu Road. Prenotate",
+              "de": "Italienische Küche unter Baobabs an der Lamu Road. Reservieren Sie vorab",
+              "fr": "Cuisine italienne sous les baobabs, sur Lamu Road. Réservez",
+              "nl": "Italiaans onder de baobabs aan Lamu Road. Reserveer vooraf",
+              "ar": "مطبخ إيطالي تحت أشجار الباوباب على طريق لامو. احجز مسبقاً",
+              "da": "Italiensk under baobabtræerne på Lamu Road. Book i forvejen"
+            },
+            "credit": ""
+          },
+          {
+            "name": {
+              "en": "Rosada Beach",
+              "sw": "Rosada Beach",
+              "it": "Rosada Beach",
+              "de": "Rosada Beach",
+              "fr": "Rosada Beach",
+              "nl": "Rosada Beach",
+              "ar": "Rosada Beach",
+              "da": "Rosada Beach"
+            },
+            "text": {
+              "en": "On Casuarina beach. Long Friday lunches. Check their event calendar",
+              "sw": "Kwenye ufukwe wa Casuarina. Chakula kirefu cha mchana Ijumaa. Angalia ratiba yao ya matukio",
+              "it": "Sulla spiaggia di Casuarina. Lunghi pranzi del venerdì. Controllate il loro calendario eventi",
+              "de": "Am Strand von Casuarina. Ausgedehnte Freitagsmittagessen. Werfen Sie einen Blick in den Veranstaltungskalender",
+              "fr": "Sur la plage de Casuarina. Longs déjeuners le vendredi. Consultez leur calendrier d’événements",
+              "nl": "Aan het strand van Casuarina. Lange lunches op vrijdag. Bekijk hun evenementenkalender",
+              "ar": "على شاطئ Casuarina. غداءات طويلة يوم الجمعة. اطّلع على جدول فعالياتهم",
+              "da": "På Casuarina-stranden. Lange fredagsfrokoster. Tjek deres eventkalender"
+            },
+            "credit": ""
+          },
+          {
+            "name": {
+              "en": "Onda at Diamonds",
+              "sw": "Onda at Diamonds",
+              "it": "Onda at Diamonds",
+              "de": "Onda at Diamonds",
+              "fr": "Onda at Diamonds",
+              "nl": "Onda at Diamonds",
+              "ar": "Onda at Diamonds",
+              "da": "Onda at Diamonds"
+            },
+            "text": {
+              "en": "On the sand, à la carte",
+              "sw": "Mchangani, unachagua kutoka kwenye menyu",
+              "it": "Sulla sabbia, alla carta",
+              "de": "Im Sand, à la carte",
+              "fr": "Les pieds dans le sable, à la carte",
+              "nl": "In het zand, à la carte",
+              "ar": "على الرمل، حسب قائمة الطعام",
+              "da": "I sandet, à la carte"
+            },
+            "credit": ""
+          }
+        ]
+      }
+    ],
+    "notes": [
+      {
+        "en": "Book Sapori, Jahazi and Rosada",
+        "sw": "Weka nafasi Sapori, Jahazi na Rosada",
+        "it": "Prenotate da Sapori, Jahazi e Rosada",
+        "de": "Reservieren Sie bei Sapori, Jahazi und Rosada",
+        "fr": "Réservez chez Sapori, Jahazi et Rosada",
+        "nl": "Reserveer bij Sapori, Jahazi en Rosada",
+        "ar": "احجز في Sapori وJahazi وRosada",
+        "da": "Book Sapori, Jahazi og Rosada"
+      },
+      {
+        "en": "Confirm on the day: kitchens here move and close with the season",
+        "sw": "Thibitisha siku hiyo hiyo: migahawa hapa huhama na kufungwa kulingana na msimu",
+        "it": "Verificate il giorno stesso: qui le cucine cambiano e chiudono con la stagione",
+        "de": "Am selben Tag nachfragen: Küchen ziehen hier um oder schließen je nach Saison",
+        "fr": "Vérifiez le jour même : ici, les cuisines changent et ferment selon la saison",
+        "nl": "Bevestig op de dag zelf: keukens verhuizen en sluiten hier met het seizoen",
+        "ar": "تأكّد في اليوم نفسه: المطابخ هنا تنتقل وتُغلق حسب الموسم",
+        "da": "Bekræft samme dag: køkkenerne her flytter og lukker efter sæsonen"
+      },
+      {
+        "en": "Lobster is sold by weight. Ask the price before it goes on the grill",
+        "sw": "Kamba (lobster) huuzwa kwa uzito. Uliza bei kabla haijawekwa kwenye moto",
+        "it": "L’aragosta si vende a peso. Chiedete il prezzo prima che vada sulla griglia",
+        "de": "Hummer wird nach Gewicht verkauft. Fragen Sie nach dem Preis, bevor er auf den Grill kommt",
+        "fr": "La langouste se vend au poids. Demandez le prix avant qu’elle passe sur le grill",
+        "nl": "Kreeft wordt per gewicht verkocht. Vraag de prijs voordat hij op de grill gaat",
+        "ar": "يُباع الكركند بالوزن. اسأل عن السعر قبل وضعه على الشواية",
+        "da": "Hummer sælges efter vægt. Spørg om prisen, før den kommer på grillen"
+      }
+    ]
+  },
+  "groceries": {
+    "intro": {
+      "en": "Need groceries? Here are your options.",
+      "sw": "Unahitaji vyakula na mahitaji? Hizi ndizo chaguo zako.",
+      "it": "Vi serve la spesa? Ecco le vostre opzioni.",
+      "de": "Sie brauchen Lebensmittel? Hier sind Ihre Möglichkeiten.",
+      "fr": "Besoin de courses ? Voici vos options.",
+      "nl": "Boodschappen nodig? Dit zijn uw mogelijkheden.",
+      "ar": "تحتاج إلى مشتريات البقالة؟ إليك الخيارات المتاحة.",
+      "da": "Brug for dagligvarer? Her er jeres muligheder."
+    },
+    "options": [
+      {
+        "id": "naivas",
+        "icon": "cart",
+        "title": "Naivas Online",
+        "text": {
+          "en": "Order your groceries online from Naivas",
+          "sw": "Agiza mahitaji yako mtandaoni kutoka Naivas",
+          "it": "Ordinate la spesa online da Naivas",
+          "de": "Bestellen Sie Ihre Lebensmittel online bei Naivas",
+          "fr": "Commandez vos courses en ligne chez Naivas",
+          "nl": "Bestel uw boodschappen online bij Naivas",
+          "ar": "اطلب مشترياتك عبر الإنترنت من Naivas",
+          "da": "Bestil jeres dagligvarer online hos Naivas"
+        },
+        "link": "https://www.naivas.online/"
+      },
+      {
+        "id": "seven-to-seven",
+        "icon": "chat",
+        "title": "Seven to Seven",
+        "text": {
+          "en": "Send your shopping list and your shopping will be sent to you",
+          "sw": "Tuma orodha yako ya ununuzi na bidhaa zako zitaletwa kwako",
+          "it": "Inviate la lista della spesa e vi verrà consegnata",
+          "de": "Senden Sie Ihre Einkaufsliste, und Ihr Einkauf wird Ihnen geliefert",
+          "fr": "Envoyez votre liste de courses et vos achats vous seront livrés",
+          "nl": "Stuur uw boodschappenlijst en uw boodschappen worden bij u bezorgd",
+          "ar": "أرسل قائمة التسوق وستصلك مشترياتك",
+          "da": "Send jeres indkøbsliste, så bliver varerne bragt ud til jer"
+        },
+        "whatsapp": "",
+        "prefill": "Hello, here is my shopping list:"
+      },
+      {
+        "id": "rider",
+        "icon": "moto",
+        "title": {
+          "en": "Rider Delivery",
+          "sw": "Usafirishaji kwa bodaboda",
+          "it": "Consegna con fattorino",
+          "de": "Lieferung per Kurier",
+          "fr": "Livraison par coursier",
+          "nl": "Bezorging per koerier",
+          "ar": "التوصيل بالدرّاجة",
+          "da": "Levering med bud"
+        },
+        "text": {
+          "en": "Riders are available for deliveries. Ask your host for a rider contact",
+          "sw": "Waendesha bodaboda wanapatikana kwa usafirishaji. Muulize mwenyeji wako mawasiliano ya mmoja wao",
+          "it": "Sono disponibili fattorini per le consegne. Chiedete all'host il contatto di un fattorino",
+          "de": "Für Lieferungen stehen Kuriere bereit. Fragen Sie Ihren Gastgeber nach einem Kontakt",
+          "fr": "Des coursiers sont disponibles pour les livraisons. Demandez à votre hôte le contact d'un coursier",
+          "nl": "Er zijn koeriers beschikbaar voor bezorging. Vraag uw gastheer om een contact",
+          "ar": "يتوفر عمّال توصيل على الدراجات. اطلب من مضيفك رقم أحدهم",
+          "da": "Der er bude til levering. Spørg jeres vært om en kontakt"
+        },
+        "askHost": true,
+        "rider": {
+          "name": "",
+          "phone": "",
+          "whatsapp": ""
+        }
+      },
+      {
+        "id": "kiosk",
+        "icon": "store",
+        "title": {
+          "en": "Local Kiosk",
+          "sw": "Kioski cha karibu",
+          "it": "Chiosco locale",
+          "de": "Kiosk in der Nähe",
+          "fr": "Kiosque du quartier",
+          "nl": "Kiosk in de buurt",
+          "ar": "الكشك المحلي",
+          "da": "Lokal kiosk"
+        },
+        "text": {
+          "en": "For simple items, visit the local kiosk. Ask the guest guardian for directions",
+          "sw": "Kwa vitu vidogo, tembelea kioski cha karibu. Muulize msimamizi wa wageni (guest guardian) akuelekeze",
+          "it": "Per le cose semplici, andate al chiosco locale. Chiedete indicazioni al guest guardian",
+          "de": "Für einfache Dinge gehen Sie zum Kiosk in der Nähe. Fragen Sie den Guest Guardian nach dem Weg",
+          "fr": "Pour les petites courses, allez au kiosque du quartier. Demandez le chemin au guest guardian",
+          "nl": "Voor eenvoudige dingen kunt u naar de kiosk in de buurt. Vraag de guest guardian de weg",
+          "ar": "للأغراض البسيطة، زُر الكشك المحلي. اسأل مسؤول الضيوف عن الطريق",
+          "da": "Til småting kan I gå til den lokale kiosk. Spørg guest guardian om vej"
+        }
+      }
+    ],
+    "note": {
+      "en": "Delivery fees will be added",
+      "sw": "Gharama za usafirishaji zitaongezwa",
+      "it": "Verranno aggiunte le spese di consegna",
+      "de": "Liefergebühren kommen hinzu",
+      "fr": "Des frais de livraison seront ajoutés",
+      "nl": "Er worden bezorgkosten berekend",
+      "ar": "ستُضاف رسوم التوصيل",
+      "da": "Der tillægges leveringsgebyr"
+    }
+  },
+  "thanks": {
+    "photo": "img/welcome-beach.jpg",
+    "messageTitle": {
+      "en": "A message from your host and the team",
+      "sw": "Ujumbe kutoka kwa mwenyeji wako na timu",
+      "it": "Un messaggio dal vostro host e dal team",
+      "de": "Eine Nachricht von Ihrem Host und dem Team",
+      "fr": "Un message de votre hôte et de l’équipe",
+      "nl": "Een bericht van uw gastheer en het team",
+      "ar": "رسالة من مضيفك والفريق",
+      "da": "En hilsen fra jeres vært og teamet"
+    },
+    "heading": {
+      "en": "Thank you for staying with us",
+      "sw": "Asante kwa kukaa nasi",
+      "it": "Grazie per aver soggiornato da noi",
+      "de": "Danke, dass Sie bei uns waren",
+      "fr": "Merci d'avoir séjourné chez nous",
+      "nl": "Bedankt voor uw verblijf bij ons",
+      "ar": "شكراً لإقامتكم معنا",
+      "da": "Tak fordi I boede hos os"
+    },
+    "message": {
+      "en": "It was a pleasure to host you. We hope you enjoyed your time with us and made some happy memories. Safe travels and we hope to welcome you back soon.",
+      "sw": "Ilikuwa furaha kubwa kukukaribisha. Tunatumaini ulifurahia muda wako nasi na umepata kumbukumbu nzuri. Safari njema, na tunatumaini kukukaribisha tena hivi karibuni.",
+      "it": "È stato un piacere ospitarvi. Speriamo che il soggiorno vi sia piaciuto e che portiate con voi bei ricordi. Buon viaggio, e speriamo di riavervi presto con noi.",
+      "de": "Es war uns eine Freude, Sie zu Gast zu haben. Wir hoffen, Sie haben Ihre Zeit bei uns genossen und schöne Erinnerungen gesammelt. Gute Reise – wir hoffen, Sie bald wieder begrüßen zu dürfen.",
+      "fr": "Ce fut un plaisir de vous accueillir. Nous espérons que vous avez apprécié votre séjour et que vous repartez avec de beaux souvenirs. Bon voyage, et nous espérons vous accueillir de nouveau bientôt.",
+      "nl": "Het was een genoegen u te ontvangen. We hopen dat u van uw tijd bij ons hebt genoten en mooie herinneringen hebt gemaakt. Goede reis, en we hopen u snel weer te verwelkomen.",
+      "ar": "كان من دواعي سرورنا استضافتكم. نأمل أن تكونوا قد استمتعتم بوقتكم معنا وصنعتم ذكريات سعيدة. رحلة آمنة، ونأمل أن نرحّب بكم مجدداً قريباً.",
+      "da": "Det var en fornøjelse at have jer som gæster. Vi håber, I nød tiden hos os og fik gode minder med hjem. God rejse, og vi håber at byde jer velkommen igen snart."
+    },
+    "reviewTitle": {
+      "en": "Leave a review",
+      "sw": "Acha maoni",
+      "it": "Lasciate una recensione",
+      "de": "Bewertung abgeben",
+      "fr": "Laissez un avis",
+      "nl": "Laat een review achter",
+      "ar": "اترك تقييماً",
+      "da": "Skriv en anmeldelse"
+    },
+    "reviewText": {
+      "en": "Tell others about your stay, whenever suits you. Most guests leave a review after they get home, on the site they booked with.",
+      "sw": "Waambie wengine kuhusu kukaa kwako, wakati wowote unaokufaa. Wageni wengi huacha maoni baada ya kufika nyumbani, kwenye tovuti waliyotumia kuweka nafasi.",
+      "it": "Raccontate agli altri il vostro soggiorno, quando preferite. La maggior parte degli ospiti lascia una recensione una volta a casa, sul sito con cui ha prenotato.",
+      "de": "Erzählen Sie anderen von Ihrem Aufenthalt, wann immer es Ihnen passt. Die meisten Gäste schreiben ihre Bewertung zu Hause, auf der Seite, über die sie gebucht haben.",
+      "fr": "Parlez de votre séjour aux autres, quand cela vous convient. La plupart des voyageurs laissent un avis une fois rentrés, sur le site où ils ont réservé.",
+      "nl": "Vertel anderen over uw verblijf, wanneer het u uitkomt. De meeste gasten schrijven thuis een review, op de site waar ze hebben geboekt.",
+      "ar": "أخبر الآخرين عن إقامتك متى ما ناسبك ذلك. يترك معظم الضيوف تقييمهم بعد عودتهم إلى منازلهم، على الموقع الذي حجزوا من خلاله.",
+      "da": "Fortæl andre om jeres ophold, når det passer jer. De fleste gæster skriver en anmeldelse, når de er kommet hjem, på den side, de bookede via."
+    },
+    "reviewLink": "",
+    "recommendTitle": {
+      "en": "Share a recommendation",
+      "sw": "Shiriki pendekezo",
+      "it": "Condividete un suggerimento",
+      "de": "Teilen Sie eine Empfehlung",
+      "fr": "Partagez une recommandation",
+      "nl": "Deel een aanbeveling",
+      "ar": "شارك توصية",
+      "da": "Del en anbefaling"
+    },
+    "recommendText": {
+      "en": "Have a suggestion or a favourite local place? Tell us.",
+      "sw": "Una pendekezo au sehemu unayoipenda hapa karibu? Tuambie.",
+      "it": "Avete un suggerimento o un posto preferito in zona? Raccontatecelo.",
+      "de": "Haben Sie einen Vorschlag oder einen Lieblingsort in der Gegend? Erzählen Sie es uns.",
+      "fr": "Une suggestion ou un endroit préféré dans le coin ? Dites-le-nous.",
+      "nl": "Hebt u een tip of een favoriete plek in de buurt? Laat het ons weten.",
+      "ar": "هل لديك اقتراح أو مكان محلي مفضّل؟ أخبرنا.",
+      "da": "Har I et forslag eller et yndlingssted i området? Fortæl os det."
+    },
+    "recommendPrivate": {
+      "en": "Your recommendation goes privately to your host by WhatsApp. It stays private.",
+      "sw": "Pendekezo lako linamfikia mwenyeji wako faraghani kupitia WhatsApp. Linabaki kuwa siri.",
+      "it": "Il vostro suggerimento arriva in privato all'host tramite WhatsApp. Resta privato.",
+      "de": "Ihre Empfehlung geht privat per WhatsApp an Ihren Gastgeber. Sie bleibt privat.",
+      "fr": "Votre recommandation est envoyée en privé à votre hôte par WhatsApp. Elle reste privée.",
+      "nl": "Uw aanbeveling gaat via WhatsApp privé naar uw gastheer. Ze blijft privé.",
+      "ar": "تصل توصيتك إلى مضيفك بشكل خاص عبر واتساب. وتبقى خاصة.",
+      "da": "Jeres anbefaling sendes privat til jeres vært via WhatsApp. Den forbliver privat."
+    },
+    "recommendMax": 500,
+    "offersTitle": {
+      "en": "Future offers",
+      "sw": "Ofa za baadaye",
+      "it": "Offerte future",
+      "de": "Künftige Angebote",
+      "fr": "Offres futures",
+      "nl": "Toekomstige aanbiedingen",
+      "ar": "العروض المستقبلية",
+      "da": "Fremtidige tilbud"
+    },
+    "offersText": {
+      "en": "Would you like to hear about future discounts and packages?",
+      "sw": "Ungependa kusikia kuhusu punguzo na vifurushi vya baadaye?",
+      "it": "Volete ricevere notizie su sconti e pacchetti futuri?",
+      "de": "Möchten Sie über künftige Rabatte und Pakete informiert werden?",
+      "fr": "Souhaitez-vous être informé de nos futures réductions et forfaits ?",
+      "nl": "Wilt u op de hoogte blijven van toekomstige kortingen en arrangementen?",
+      "ar": "هل تودّ معرفة الخصومات والباقات المستقبلية؟",
+      "da": "Vil I gerne høre om fremtidige rabatter og pakker?"
+    },
+    "offersOptional": {
+      "en": "This is optional.",
+      "sw": "Hili si lazima.",
+      "it": "È facoltativo.",
+      "de": "Dies ist freiwillig.",
+      "fr": "Ceci est facultatif.",
+      "nl": "Dit is vrijblijvend.",
+      "ar": "هذا اختياري.",
+      "da": "Det er frivilligt."
+    },
+    "consent": {
+      "en": "I agree to be contacted about future discounts and packages using the method I chose.",
+      "sw": "Ninakubali kuwasiliana nami kuhusu punguzo na vifurushi vya baadaye kwa njia niliyochagua.",
+      "it": "Acconsento a essere contattato in merito a sconti e pacchetti futuri tramite il metodo che ho scelto.",
+      "de": "Ich bin damit einverstanden, über künftige Rabatte und Pakete auf dem von mir gewählten Weg kontaktiert zu werden.",
+      "fr": "J'accepte d'être contacté au sujet des futures réductions et forfaits par le moyen que j'ai choisi.",
+      "nl": "Ik ga ermee akkoord dat er via de door mij gekozen methode contact met mij wordt opgenomen over toekomstige kortingen en arrangementen.",
+      "ar": "أوافق على التواصل معي بشأن الخصومات والباقات المستقبلية بالطريقة التي اخترتها.",
+      "da": "Jeg accepterer at blive kontaktet om fremtidige rabatter og pakker via den metode, jeg har valgt."
+    },
+    "withdraw": {
+      "en": "You can withdraw your consent at any time: message your host on WhatsApp and ask to be removed, and we will stop contacting you.",
+      "sw": "Unaweza kuondoa ridhaa yako wakati wowote: mtumie mwenyeji wako ujumbe wa WhatsApp na uombe kuondolewa, nasi tutaacha kuwasiliana nawe.",
+      "it": "Potete revocare il consenso in qualsiasi momento: scrivete all'host su WhatsApp chiedendo di essere rimossi e smetteremo di contattarvi.",
+      "de": "Sie können Ihre Einwilligung jederzeit widerrufen: Schreiben Sie Ihrem Gastgeber per WhatsApp, dass Sie entfernt werden möchten, und wir kontaktieren Sie nicht mehr.",
+      "fr": "Vous pouvez retirer votre consentement à tout moment : écrivez à votre hôte sur WhatsApp pour demander à être retiré, et nous cesserons de vous contacter.",
+      "nl": "U kunt uw toestemming altijd intrekken: stuur uw gastheer een WhatsApp-bericht met het verzoek u te verwijderen, en we nemen geen contact meer met u op.",
+      "ar": "يمكنك سحب موافقتك في أي وقت: راسل مضيفك على واتساب واطلب إزالتك، وسنتوقف عن التواصل معك.",
+      "da": "I kan til enhver tid trække jeres samtykke tilbage: skriv til jeres vært på WhatsApp og bed om at blive fjernet, så stopper vi med at kontakte jer."
+    },
+    "signoff": {
+      "en": "{hostName} and the team",
+      "sw": "{hostName} na timu",
+      "it": "{hostName} e il team",
+      "de": "{hostName} und das Team",
+      "fr": "{hostName} et l’équipe",
+      "nl": "{hostName} en het team",
+      "ar": "{hostName} والفريق",
+      "da": "{hostName} og teamet"
+    }
+  },
+  "team": {
+    "intro": {
+      "en": "We work together to help you enjoy a comfortable and peaceful stay.",
+      "sw": "Tunashirikiana kukusaidia kufurahia kukaa kwa starehe na utulivu.",
+      "it": "Lavoriamo insieme per offrirvi un soggiorno comodo e tranquillo.",
+      "de": "Wir arbeiten zusammen, damit Sie einen angenehmen und ruhigen Aufenthalt genießen.",
+      "fr": "Nous travaillons ensemble pour que vous profitiez d’un séjour confortable et paisible.",
+      "nl": "We werken samen zodat u kunt genieten van een comfortabel en rustig verblijf.",
+      "ar": "نعمل معاً لنساعدك على الاستمتاع بإقامة مريحة وهادئة.",
+      "da": "Vi arbejder sammen, så I kan få et behageligt og fredeligt ophold."
+    },
+    "profiles": [],
+    "message": {
+      "title": {
+        "en": "A message from your host and the team",
+        "sw": "Ujumbe kutoka kwa mwenyeji wako na timu",
+        "it": "Un messaggio dal vostro host e dal team",
+        "de": "Eine Nachricht von Ihrem Host und dem Team",
+        "fr": "Un message de votre hôte et de l’équipe",
+        "nl": "Een bericht van uw gastheer en het team",
+        "ar": "رسالة من مضيفك والفريق",
+        "da": "En hilsen fra jeres vært og teamet"
+      },
+      "text": {
+        "en": "Welcome to Dhahabu Village. We are so glad you are here. Our team works quietly in the background so that you can relax and enjoy your stay. If you need anything at all, just message us. We are always happy to help.",
+        "sw": "Karibu Dhahabu Village. Tunafurahi sana kuwa nawe hapa. Timu yetu inafanya kazi kimya kimya nyuma ya pazia ili upumzike na kufurahia kukaa kwako. Ukihitaji chochote, tutumie ujumbe tu. Tuko tayari kukusaidia wakati wote.",
+        "it": "Benvenuti a Dhahabu Village. Siamo felici di avervi qui. Il nostro team lavora dietro le quinte perché possiate rilassarvi e godervi il soggiorno. Per qualsiasi necessità, scriveteci: saremo sempre felici di aiutarvi.",
+        "de": "Willkommen in Dhahabu Village. Wir freuen uns sehr, dass Sie hier sind. Unser Team arbeitet im Hintergrund, damit Sie sich entspannen und Ihren Aufenthalt genießen können. Wenn Sie etwas brauchen, schreiben Sie uns einfach. Wir helfen Ihnen jederzeit gern.",
+        "fr": "Bienvenue à Dhahabu Village. Nous sommes ravis de vous accueillir. Notre équipe travaille en coulisses pour que vous puissiez vous détendre et profiter de votre séjour. Si vous avez besoin de quoi que ce soit, écrivez-nous : nous serons toujours heureux de vous aider.",
+        "nl": "Welkom in Dhahabu Village. We zijn blij dat u er bent. Ons team werkt rustig op de achtergrond, zodat u kunt ontspannen en genieten van uw verblijf. Hebt u iets nodig? Stuur ons gerust een bericht. We helpen u altijd graag.",
+        "ar": "مرحباً بكم في Dhahabu Village. يسعدنا وجودكم هنا. يعمل فريقنا بهدوء خلف الكواليس لتسترخوا وتستمتعوا بإقامتكم. إذا احتجتم إلى أي شيء، راسلونا فحسب. يسعدنا دائماً أن نساعد.",
+        "da": "Velkommen til Dhahabu Village. Vi er så glade for, at I er her. Vores team arbejder stille i baggrunden, så I kan slappe af og nyde jeres ophold. Har I brug for noget, så skriv bare til os. Vi hjælper altid gerne."
+      },
+      "signoff": {
+        "en": "{hostName} and the team",
+        "sw": "{hostName} na timu",
+        "it": "{hostName} e il team",
+        "de": "{hostName} und das Team",
+        "fr": "{hostName} et l’équipe",
+        "nl": "{hostName} en het team",
+        "ar": "{hostName} والفريق",
+        "da": "{hostName} og teamet"
+      },
+      "hostRef": "host1",
+      "button": {
+        "en": "Message us",
+        "sw": "Tutumie ujumbe",
+        "it": "Scriveteci",
+        "de": "Schreiben Sie uns",
+        "fr": "Écrivez-nous",
+        "nl": "Stuur ons een bericht",
+        "ar": "راسلنا",
+        "da": "Skriv til os"
+      }
+    },
+    "peopleTitle": {
+      "en": "Who's who",
+      "sw": "Nani ni nani",
+      "it": "Chi è chi",
+      "de": "Wer ist wer",
+      "fr": "Qui fait quoi",
+      "nl": "Wie is wie",
+      "ar": "تعرّف على الفريق",
+      "da": "Hvem er hvem"
+    },
+    "people": [
+      {
+        "id": "host",
+        "icon": "user",
+        "name": {
+          "en": "Esther",
+          "sw": "Esther",
+          "it": "Esther",
+          "de": "Esther",
+          "fr": "Esther",
+          "nl": "Esther",
+          "ar": "Esther",
+          "da": "Esther"
+        },
+        "role": {
+          "en": "Your host",
+          "sw": "Mwenyeji wako",
+          "it": "Il vostro host",
+          "de": "Ihr Host",
+          "fr": "Votre hôte",
+          "nl": "Uw gastheer",
+          "ar": "مضيفك",
+          "da": "Jeres vært"
+        },
+        "text": {
+          "en": "Your main contact for bookings, questions and anything you need during your stay.",
+          "sw": "Mtu wako mkuu wa kuwasiliana naye kuhusu uhifadhi, maswali na chochote unachohitaji wakati wa kukaa kwako.",
+          "it": "Il vostro riferimento principale per prenotazioni, domande e qualsiasi cosa vi serva durante il soggiorno.",
+          "de": "Ihre erste Ansprechperson für Buchungen, Fragen und alles, was Sie während Ihres Aufenthalts brauchen.",
+          "fr": "Votre contact principal pour les réservations, les questions et tout ce dont vous avez besoin pendant votre séjour.",
+          "nl": "Uw vaste aanspreekpunt voor boekingen, vragen en alles wat u tijdens uw verblijf nodig hebt.",
+          "ar": "جهة اتصالك الأساسية للحجوزات والأسئلة وكل ما تحتاجه خلال إقامتك.",
+          "da": "Jeres primære kontakt om booking, spørgsmål og alt, hvad I har brug for under opholdet."
+        }
+      },
+      {
+        "id": "management",
+        "icon": "star",
+        "name": {
+          "en": "Sara & Bilal",
+          "sw": "Sara & Bilal",
+          "it": "Sara & Bilal",
+          "de": "Sara & Bilal",
+          "fr": "Sara & Bilal",
+          "nl": "Sara & Bilal",
+          "ar": "Sara & Bilal",
+          "da": "Sara & Bilal"
+        },
+        "role": {
+          "en": "Founders of Dhahabu Village",
+          "sw": "Waanzilishi wa Dhahabu Village",
+          "it": "Fondatori di Dhahabu Village",
+          "de": "Gründer von Dhahabu Village",
+          "fr": "Fondateurs de Dhahabu Village",
+          "nl": "Oprichters van Dhahabu Village",
+          "ar": "مؤسسا Dhahabu Village",
+          "da": "Grundlæggerne af Dhahabu Village"
+        },
+        "text": {
+          "en": "The founders and masterminds of Dhahabu Village. Their vision created this peaceful corner of the coast, and their care keeps it beautiful every day.",
+          "sw": "Waanzilishi na wabunifu wakuu wa Dhahabu Village. Maono yao yalianzisha kona hii tulivu ya pwani, na utunzaji wao unaifanya iwe nzuri kila siku.",
+          "it": "I fondatori e le menti di Dhahabu Village. La loro visione ha creato questo angolo tranquillo della costa e la loro cura lo rende bello ogni giorno.",
+          "de": "Die Gründer und Vordenker von Dhahabu Village. Ihre Vision hat diesen friedlichen Flecken Küste geschaffen, und ihre Sorgfalt hält ihn jeden Tag schön.",
+          "fr": "Les fondateurs et les esprits derrière Dhahabu Village. Leur vision a donné naissance à ce coin paisible de la côte, et leur attention le garde magnifique chaque jour.",
+          "nl": "De oprichters en het brein achter Dhahabu Village. Hun visie schiep dit rustige stukje kust, en dankzij hun zorg blijft het elke dag mooi.",
+          "ar": "مؤسسا Dhahabu Village والعقلان المدبّران وراءها. رؤيتهما صنعت هذه الزاوية الهادئة من الساحل، وعنايتهما تحافظ على جمالها كل يوم.",
+          "da": "Grundlæggerne og hjernerne bag Dhahabu Village. Deres vision skabte dette fredelige hjørne af kysten, og deres omsorg holder det smukt hver dag."
+        }
+      },
+      {
+        "id": "guardian",
+        "icon": "key",
+        "name": {
+          "en": "Guest guardian",
+          "sw": "Msimamizi wa wageni",
+          "it": "Guest guardian",
+          "de": "Guest Guardian",
+          "fr": "Guest guardian",
+          "nl": "Guest guardian",
+          "ar": "مسؤول الضيوف",
+          "da": "Guest guardian"
+        },
+        "role": {
+          "en": "On site",
+          "sw": "Yupo hapa kijijini",
+          "it": "Sul posto",
+          "de": "Vor Ort",
+          "fr": "Sur place",
+          "nl": "Ter plaatse",
+          "ar": "في الموقع",
+          "da": "På stedet"
+        },
+        "text": {
+          "en": "Welcomes you, shows you the house, hands over the keys and can give you directions.",
+          "sw": "Anakukaribisha, anakuonyesha nyumba, anakukabidhi funguo na anaweza kukuelekeza.",
+          "it": "Vi accoglie, vi mostra la casa, vi consegna le chiavi e può darvi indicazioni.",
+          "de": "Empfängt Sie, zeigt Ihnen das Haus, übergibt die Schlüssel und hilft Ihnen mit Wegbeschreibungen.",
+          "fr": "Vous accueille, vous fait visiter la maison, vous remet les clés et peut vous indiquer le chemin.",
+          "nl": "Verwelkomt u, laat u het huis zien, geeft u de sleutels en kan u de weg wijzen.",
+          "ar": "يستقبلك ويُريك المنزل ويسلّمك المفاتيح ويمكنه إرشادك إلى الطريق.",
+          "da": "Tager imod jer, viser jer huset, giver jer nøglerne og kan vise jer vej."
+        }
+      },
+      {
+        "id": "owners",
+        "icon": "heart",
+        "name": {
+          "en": "Our home owners",
+          "sw": "Wamiliki wa nyumba zetu",
+          "it": "I proprietari delle case",
+          "de": "Unsere Hauseigentümer",
+          "fr": "Nos propriétaires",
+          "nl": "Onze huiseigenaren",
+          "ar": "ملّاك منازلنا",
+          "da": "Vores husejere"
+        },
+        "role": {
+          "en": "Behind the scenes",
+          "sw": "Nyuma ya pazia",
+          "it": "Dietro le quinte",
+          "de": "Hinter den Kulissen",
+          "fr": "En coulisses",
+          "nl": "Achter de schermen",
+          "ar": "خلف الكواليس",
+          "da": "Bag kulisserne"
+        },
+        "text": {
+          "en": "The heart behind every home. They have created beautiful places to stay and kindly trust us to share them with you. We are truly grateful for their support.",
+          "sw": "Moyo wa kila nyumba. Wamejenga makazi mazuri na kwa ukarimu wanatuamini kuyashiriki nawe. Tunashukuru sana kwa msaada wao.",
+          "it": "Il cuore di ogni casa. Hanno creato luoghi splendidi in cui soggiornare e ci affidano con fiducia il compito di condividerli con voi. Siamo davvero grati per il loro sostegno.",
+          "de": "Das Herz jedes Hauses. Sie haben wunderschöne Unterkünfte geschaffen und vertrauen uns, sie mit Ihnen zu teilen. Wir sind ihnen für ihre Unterstützung sehr dankbar.",
+          "fr": "Le cœur de chaque maison. Ils ont créé de superbes lieux de séjour et nous font confiance pour les partager avec vous. Nous leur sommes sincèrement reconnaissants de leur soutien.",
+          "nl": "Het hart van elk huis. Zij hebben prachtige verblijven gecreëerd en vertrouwen ons toe ze met u te delen. We zijn hun oprecht dankbaar voor hun steun.",
+          "ar": "قلب كل منزل. أنشأوا أماكن إقامة جميلة ويأتمنوننا بكرم على مشاركتها معك. نحن ممتنون حقاً لدعمهم.",
+          "da": "Hjertet i hvert hjem. De har skabt smukke steder at bo og giver os tilliden til at dele dem med jer. Vi er oprigtigt taknemmelige for deres støtte."
+        }
+      }
+    ]
+  },
+  "funFacts": [
+    {
+      "en": "The Vasco da Gama Pillar on the Malindi seafront was put up in 1498. It is one of the oldest European monuments in Africa.",
+      "sw": "Nguzo ya Vasco da Gama ufukweni mwa Malindi ilisimikwa mwaka 1498. Ni mojawapo ya makumbusho ya kale zaidi ya Kizungu barani Afrika.",
+      "it": "La Colonna di Vasco da Gama sul lungomare di Malindi fu eretta nel 1498. È uno dei monumenti europei più antichi dell’Africa.",
+      "de": "Die Vasco-da-Gama-Säule an der Uferpromenade von Malindi wurde 1498 errichtet. Sie gehört zu den ältesten europäischen Denkmälern Afrikas.",
+      "fr": "Le pilier de Vasco de Gama, sur le front de mer de Malindi, a été érigé en 1498. C’est l’un des plus anciens monuments européens d’Afrique.",
+      "nl": "De zuil van Vasco da Gama aan de boulevard van Malindi werd in 1498 opgericht. Het is een van de oudste Europese monumenten in Afrika.",
+      "ar": "أُقيم عمود فاسكو دا غاما على الواجهة البحرية في ماليندي عام 1498، وهو من أقدم المعالم الأوروبية في أفريقيا.",
+      "da": "Vasco da Gama-søjlen på strandpromenaden i Malindi blev rejst i 1498. Den er et af de ældste europæiske monumenter i Afrika."
+    },
+    {
+      "en": "Malindi Marine National Park was created in 1968, making it one of the oldest marine parks in Africa.",
+      "sw": "Hifadhi ya Taifa ya Bahari ya Malindi ilianzishwa mwaka 1968, na ni mojawapo ya hifadhi za bahari za kale zaidi barani Afrika.",
+      "it": "Il Parco Nazionale Marino di Malindi è stato istituito nel 1968: è uno dei parchi marini più antichi dell’Africa.",
+      "de": "Der Malindi Marine National Park wurde 1968 gegründet und ist damit einer der ältesten Meeresparks Afrikas.",
+      "fr": "Le parc national marin de Malindi a été créé en 1968, ce qui en fait l’un des plus anciens parcs marins d’Afrique.",
+      "nl": "Malindi Marine National Park werd in 1968 opgericht en is daarmee een van de oudste zeeparken van Afrika.",
+      "ar": "أُنشئ متنزه ماليندي البحري الوطني عام 1968، ما يجعله من أقدم المتنزهات البحرية في أفريقيا.",
+      "da": "Malindi Marine National Park blev oprettet i 1968 og er dermed en af Afrikas ældste havparker."
+    },
+    {
+      "en": "The Sabaki River, which meets the ocean between Malindi and Mambrui, is the last stretch of the Athi-Galana-Sabaki, Kenya’s second-longest river.",
+      "sw": "Mto Sabaki, unaoingia baharini kati ya Malindi na Mambrui, ni sehemu ya mwisho ya mto Athi-Galana-Sabaki, mto wa pili kwa urefu nchini Kenya.",
+      "it": "Il fiume Sabaki, che sfocia nell’oceano tra Malindi e Mambrui, è l’ultimo tratto dell’Athi-Galana-Sabaki, il secondo fiume più lungo del Kenya.",
+      "de": "Der Sabaki, der zwischen Malindi und Mambrui ins Meer mündet, ist der letzte Abschnitt des Athi-Galana-Sabaki, des zweitlängsten Flusses Kenias.",
+      "fr": "La rivière Sabaki, qui se jette dans l’océan entre Malindi et Mambrui, est le dernier tronçon de l’Athi-Galana-Sabaki, le deuxième plus long fleuve du Kenya.",
+      "nl": "De Sabaki, die tussen Malindi en Mambrui in de oceaan uitmondt, is het laatste stuk van de Athi-Galana-Sabaki, de op één na langste rivier van Kenia.",
+      "ar": "نهر سباكي، الذي يصب في المحيط بين ماليندي ومامبروي، هو الجزء الأخير من نهر أثي-غالانا-سباكي، ثاني أطول نهر في كينيا.",
+      "da": "Sabaki-floden, der løber ud i havet mellem Malindi og Mambrui, er den sidste del af Athi-Galana-Sabaki, Kenyas næstlængste flod."
+    },
+    {
+      "en": "The ruins of Gede, near Watamu, are the remains of a Swahili town that grew from around the 12th century and was later swallowed by the forest.",
+      "sw": "Magofu ya Gede, karibu na Watamu, ni mabaki ya mji wa Kiswahili uliokua kuanzia karibu karne ya 12 na baadaye kumezwa na msitu.",
+      "it": "Le rovine di Gede, vicino a Watamu, sono i resti di una città swahili sorta intorno al XII secolo e poi inghiottita dalla foresta.",
+      "de": "Die Ruinen von Gede bei Watamu sind die Überreste einer Swahili-Stadt, die ab etwa dem 12. Jahrhundert wuchs und später vom Wald verschluckt wurde.",
+      "fr": "Les ruines de Gede, près de Watamu, sont les vestiges d’une ville swahilie qui s’est développée à partir du XIIe siècle environ avant d’être engloutie par la forêt.",
+      "nl": "De ruïnes van Gede, bij Watamu, zijn de resten van een Swahili-stad die vanaf ongeveer de 12e eeuw groeide en later door het bos werd overwoekerd.",
+      "ar": "أطلال غيدي، قرب واتامو، هي بقايا مدينة سواحلية نمت منذ نحو القرن الثاني عشر ثم ابتلعتها الغابة لاحقاً.",
+      "da": "Ruinerne af Gede ved Watamu er resterne af en swahiliby, der voksede fra omkring det 12. århundrede og senere blev opslugt af skoven."
+    }
+  ],
+  "services": {
+    "intro": {
+      "en": "Make your stay even easier. Ask us for any of these services.",
+      "sw": "Fanya kukaa kwako kuwe rahisi zaidi. Tuombe huduma yoyote kati ya hizi.",
+      "it": "Rendete il soggiorno ancora più semplice. Chiedeteci uno di questi servizi.",
+      "de": "Machen Sie Ihren Aufenthalt noch angenehmer. Fragen Sie uns nach diesen Leistungen.",
+      "fr": "Rendez votre séjour encore plus simple. Demandez-nous l’un de ces services.",
+      "nl": "Maak uw verblijf nog makkelijker. Vraag ons naar een van deze diensten.",
+      "ar": "اجعل إقامتك أسهل. اطلب منا أيّاً من هذه الخدمات.",
+      "da": "Gør jeres ophold endnu nemmere. Spørg os om disse ydelser."
+    },
+    "items": [
+      {
+        "id": "chef",
+        "icon": "chef",
+        "title": {
+          "en": "Private chef",
+          "sw": "Mpishi binafsi",
+          "it": "Chef privato",
+          "de": "Privatkoch",
+          "fr": "Chef à domicile",
+          "nl": "Privékok",
+          "ar": "طاهٍ خاص",
+          "da": "Privat kok"
+        },
+        "text": {
+          "en": "A private chef can cook for you in your house. Tell us what you would like and we will arrange it.",
+          "sw": "Mpishi binafsi anaweza kukupikia ndani ya nyumba yako. Tuambie unachopenda nasi tutapanga.",
+          "it": "Un chef privato può cucinare per voi in casa. Diteci cosa desiderate e organizzeremo tutto.",
+          "de": "Ein Privatkoch kocht für Sie in Ihrem Haus. Sagen Sie uns, was Sie möchten, und wir organisieren es.",
+          "fr": "Un chef peut cuisiner pour vous dans votre maison. Dites-nous ce que vous souhaitez et nous nous occupons du reste.",
+          "nl": "Een privékok kan bij u in huis voor u koken. Laat ons weten wat u wilt, dan regelen wij het.",
+          "ar": "يمكن لطاهٍ خاص أن يطهو لك في منزلك. أخبرنا بما تفضّله وسنرتّب ذلك.",
+          "da": "En privat kok kan lave mad til jer i huset. Fortæl os, hvad I ønsker, så sørger vi for det."
+        }
+      },
+      {
+        "id": "airport",
+        "icon": "plane",
+        "title": {
+          "en": "Airport transfers",
+          "sw": "Usafiri wa uwanja wa ndege",
+          "it": "Transfer aeroportuali",
+          "de": "Flughafentransfer",
+          "fr": "Transferts aéroport",
+          "nl": "Luchthavenvervoer",
+          "ar": "التوصيل من وإلى المطار",
+          "da": "Lufthavnstransfer"
+        },
+        "text": {
+          "en": "Transfers to and from the airport. Send us your flight details in advance.",
+          "sw": "Usafiri wa kwenda na kutoka uwanja wa ndege. Tutumie maelezo ya safari yako ya ndege mapema.",
+          "it": "Transfer da e per l’aeroporto. Inviateci in anticipo i dettagli del volo.",
+          "de": "Transfer zum und vom Flughafen. Schicken Sie uns vorab Ihre Flugdaten.",
+          "fr": "Transferts depuis et vers l’aéroport. Envoyez-nous vos informations de vol à l’avance.",
+          "nl": "Vervoer van en naar de luchthaven. Stuur ons vooraf uw vluchtgegevens.",
+          "ar": "التوصيل من المطار وإليه. أرسل إلينا تفاصيل رحلتك مسبقاً.",
+          "da": "Transport til og fra lufthavnen. Send os jeres flyoplysninger på forhånd."
+        }
+      },
+      {
+        "id": "car",
+        "icon": "car",
+        "title": {
+          "en": "Car hire",
+          "sw": "Kukodi gari",
+          "it": "Noleggio auto",
+          "de": "Mietwagen",
+          "fr": "Location de voiture",
+          "nl": "Autoverhuur",
+          "ar": "استئجار سيارة",
+          "da": "Biludlejning"
+        },
+        "text": {
+          "en": "Hire a car for your stay. Ask us about availability and prices.",
+          "sw": "Kodi gari kwa muda wa kukaa kwako. Tuulize kuhusu upatikanaji na bei.",
+          "it": "Noleggiate un’auto per il soggiorno. Chiedeteci disponibilità e prezzi.",
+          "de": "Mieten Sie ein Auto für Ihren Aufenthalt. Fragen Sie uns nach Verfügbarkeit und Preisen.",
+          "fr": "Louez une voiture pour votre séjour. Renseignez-vous auprès de nous sur les disponibilités et les prix.",
+          "nl": "Huur een auto voor uw verblijf. Vraag ons naar beschikbaarheid en prijzen.",
+          "ar": "استأجر سيارة طوال إقامتك. اسألنا عن التوفّر والأسعار.",
+          "da": "Lej en bil under opholdet. Spørg os om ledighed og priser."
+        }
+      },
+      {
+        "id": "motorbike",
+        "icon": "moto",
+        "title": {
+          "en": "Motorbike hire",
+          "sw": "Kukodi pikipiki",
+          "it": "Noleggio moto",
+          "de": "Motorradverleih",
+          "fr": "Location de motos",
+          "nl": "Motorverhuur",
+          "ar": "استئجار دراجة نارية",
+          "da": "Motorcykeludlejning"
+        },
+        "text": {
+          "en": "Hire a motorbike to explore the village and the coast at your own pace. Ask us about availability and prices.",
+          "sw": "Kodi pikipiki uzunguke kijiji na pwani kwa mwendo wako mwenyewe. Tuulize kuhusu upatikanaji na bei.",
+          "it": "Noleggiate una moto per esplorare il villaggio e la costa con calma. Chiedeteci disponibilità e prezzi.",
+          "de": "Mieten Sie ein Motorrad und erkunden Sie das Dorf und die Küste in Ihrem Tempo. Fragen Sie uns nach Verfügbarkeit und Preisen.",
+          "fr": "Louez une moto pour explorer le village et la côte à votre rythme. Renseignez-vous auprès de nous sur les disponibilités et les prix.",
+          "nl": "Huur een motor en ontdek het dorp en de kust in uw eigen tempo. Vraag ons naar beschikbaarheid en prijzen.",
+          "ar": "استأجر دراجة نارية لاستكشاف القرية والساحل على مهلك. اسألنا عن التوفّر والأسعار.",
+          "da": "Lej en motorcykel og udforsk landsbyen og kysten i jeres eget tempo. Spørg os om ledighed og priser."
+        }
+      },
+      {
+        "id": "shuttle",
+        "icon": "bus",
+        "title": {
+          "en": "Shuttle service",
+          "sw": "Huduma ya basi dogo",
+          "it": "Servizio navetta",
+          "de": "Shuttle-Service",
+          "fr": "Service de navette",
+          "nl": "Pendeldienst",
+          "ar": "خدمة النقل المكوكي",
+          "da": "Shuttlebus"
+        },
+        "text": {
+          "en": "The shuttle runs daily between Dhahabu Village and Malindi. Book the day before, or tell us in advance which days you will need it. We confirm availability 2 hours before each trip.",
+          "sw": "Basi dogo linafanya safari kila siku kati ya Dhahabu Village na Malindi. Weka nafasi siku moja kabla, au tujulishe mapema siku utakazohitaji. Tutathibitisha nafasi saa 2 kabla ya kila safari.",
+          "it": "La navetta collega ogni giorno Dhahabu Village e Malindi. Prenotate il giorno prima o comunicateci in anticipo i giorni in cui vi servirà. Confermiamo la disponibilità 2 ore prima di ogni corsa.",
+          "de": "Das Shuttle fährt täglich zwischen Dhahabu Village und Malindi. Buchen Sie am Vortag oder sagen Sie uns vorab, an welchen Tagen Sie es brauchen. Die Verfügbarkeit bestätigen wir 2 Stunden vor jeder Fahrt.",
+          "fr": "La navette relie chaque jour Dhahabu Village et Malindi. Réservez la veille, ou indiquez-nous à l’avance les jours où vous en aurez besoin. Nous confirmons la disponibilité 2 heures avant chaque trajet.",
+          "nl": "De pendelbus rijdt dagelijks tussen Dhahabu Village en Malindi. Boek een dag van tevoren, of laat ons vooraf weten op welke dagen u hem nodig hebt. We bevestigen de beschikbaarheid 2 uur voor elke rit.",
+          "ar": "تعمل حافلة النقل يومياً بين Dhahabu Village وماليندي. احجز قبل يوم، أو أخبرنا مسبقاً بالأيام التي ستحتاجها فيها. نؤكد التوفّر قبل ساعتين من كل رحلة.",
+          "da": "Shuttlebussen kører dagligt mellem Dhahabu Village og Malindi. Book dagen før, eller fortæl os på forhånd, hvilke dage I får brug for den. Vi bekræfter ledighed 2 timer før hver tur."
+        },
+        "timetable": {
+          "title": {
+            "en": "Shuttle timetable",
+            "sw": "Ratiba ya basi dogo",
+            "it": "Orario della navetta",
+            "de": "Shuttle-Fahrplan",
+            "fr": "Horaires de la navette",
+            "nl": "Dienstregeling pendelbus",
+            "ar": "جدول حافلة النقل",
+            "da": "Køreplan for shuttlebus"
+          },
+          "rows": [
+            {
+              "route": {
+                "en": "Dhahabu Village ⇄ Malindi",
+                "sw": "Dhahabu Village ⇄ Malindi",
+                "it": "Dhahabu Village ⇄ Malindi",
+                "de": "Dhahabu Village ⇄ Malindi",
+                "fr": "Dhahabu Village ⇄ Malindi",
+                "nl": "Dhahabu Village ⇄ Malindi",
+                "ar": "Dhahabu Village ⇄ Malindi",
+                "da": "Dhahabu Village ⇄ Malindi"
+              },
+              "days": {
+                "en": "Daily",
+                "sw": "Kila siku",
+                "it": "Tutti i giorni",
+                "de": "Täglich",
+                "fr": "Tous les jours",
+                "nl": "Dagelijks",
+                "ar": "يومياً",
+                "da": "Dagligt"
+              },
+              "times": {
+                "en": "9:00 AM – 12:30 PM",
+                "sw": "9:00 AM – 12:30 PM",
+                "it": "9:00 – 12:30",
+                "de": "9:00 – 12:30 Uhr",
+                "fr": "9 h 00 – 12 h 30",
+                "nl": "9.00 – 12.30 uur",
+                "ar": "9:00 ص – 12:30 م",
+                "da": "kl. 9.00 – 12.30"
+              }
+            },
+            {
+              "route": {
+                "en": "Dhahabu Village ⇄ Malindi",
+                "sw": "Dhahabu Village ⇄ Malindi",
+                "it": "Dhahabu Village ⇄ Malindi",
+                "de": "Dhahabu Village ⇄ Malindi",
+                "fr": "Dhahabu Village ⇄ Malindi",
+                "nl": "Dhahabu Village ⇄ Malindi",
+                "ar": "Dhahabu Village ⇄ Malindi",
+                "da": "Dhahabu Village ⇄ Malindi"
+              },
+              "days": {
+                "en": "Daily",
+                "sw": "Kila siku",
+                "it": "Tutti i giorni",
+                "de": "Täglich",
+                "fr": "Tous les jours",
+                "nl": "Dagelijks",
+                "ar": "يومياً",
+                "da": "Dagligt"
+              },
+              "times": {
+                "en": "1:00 PM – 5:00 PM",
+                "sw": "1:00 PM – 5:00 PM",
+                "it": "13:00 – 17:00",
+                "de": "13:00 – 17:00 Uhr",
+                "fr": "13 h 00 – 17 h 00",
+                "nl": "13.00 – 17.00 uur",
+                "ar": "1:00 م – 5:00 م",
+                "da": "kl. 13.00 – 17.00"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "note": {
+      "en": "Prices and availability vary. Ask before booking.",
+      "sw": "Bei na upatikanaji hutofautiana. Uliza kabla ya kuweka nafasi.",
+      "it": "Prezzi e disponibilità variano. Chiedete prima di prenotare.",
+      "de": "Preise und Verfügbarkeit variieren. Bitte vor der Buchung nachfragen.",
+      "fr": "Les prix et disponibilités varient. Renseignez-vous avant de réserver.",
+      "nl": "Prijzen en beschikbaarheid verschillen. Vraag het na voordat u boekt.",
+      "ar": "تختلف الأسعار والتوفّر. اسأل قبل الحجز.",
+      "da": "Priser og ledighed varierer. Spørg før booking."
+    }
+  },
+  "publishedAt": "2026-11-29T14:09:15.900Z"
+}
