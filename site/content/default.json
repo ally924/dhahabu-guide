@@ -2368,8 +2368,10 @@
           "ar": "أرسل قائمة التسوق وستصلك مشترياتك",
           "da": "Send jeres indkøbsliste, så bliver varerne bragt ud til jer"
         },
-        "whatsapp": "",
+        "whatsapp": "+254721341340",
+        "phone": "+254721341340",
         "prefill": "Hello, here is my shopping list:"
+       
       },
       {
         "id": "rider",
