@@ -2029,16 +2029,16 @@
             "credit": "",
             "phone": "+254 722 230 931"
           }
-                    {
-            "name": {
-              "en": "Chiringuito – Mambrui Dunes and Campsite",
-              "sw": "Chiringuito – Mambrui Dunes and Campsite",
-              "it": "Chiringuito – Mambrui Dunes and Campsite",
-              "de": "Chiringuito – Mambrui Dunes and Campsite",
-              "fr": "Chiringuito – Mambrui Dunes and Campsite",
-              "nl": "Chiringuito – Mambrui Dunes and Campsite",
-              "ar": "Chiringuito – Mambrui Dunes and Campsite",
-              "da": "Chiringuito – Mambrui Dunes and Campsite"
+          {
+          "name": {
+            "en": "Chiringuito – Mambrui Dunes and Campsite",
+            "sw": "Chiringuito – Mambrui Dunes and Campsite",
+            "it": "Chiringuito – Mambrui Dunes and Campsite",
+            "de": "Chiringuito – Mambrui Dunes and Campsite",
+            "fr": "Chiringuito – Mambrui Dunes and Campsite",
+            "nl": "Chiringuito – Mambrui Dunes and Campsite",
+            "ar": "Chiringuito – Mambrui Dunes and Campsite",
+            "da": "Chiringuito – Mambrui Dunes and Campsite"
             },
             "text": {
               "en": "Beach bar and restaurant at Mambrui Dunes and Campsite. Call ahead to check opening times.",
@@ -2161,29 +2161,7 @@
             },
             "credit": ""
           },
-          {
-            "name": {
-              "en": "Kilili Beach at Kilili Baharini",
-              "sw": "Kilili Beach at Kilili Baharini",
-              "it": "Kilili Beach at Kilili Baharini",
-              "de": "Kilili Beach at Kilili Baharini",
-              "fr": "Kilili Beach at Kilili Baharini",
-              "nl": "Kilili Beach at Kilili Baharini",
-              "ar": "Kilili Beach at Kilili Baharini",
-              "da": "Kilili Beach at Kilili Baharini"
-            },
-            "text": {
-              "en": "On the waterfront, for the evening",
-              "sw": "Kando ya bahari, kwa jioni",
-              "it": "Sul lungomare, per la sera",
-              "de": "Am Wasser, für den Abend",
-              "fr": "Au bord de l’eau, pour le soir",
-              "nl": "Aan het water, voor de avond",
-              "ar": "على الواجهة البحرية، للسهرة",
-              "da": "Ved vandet, til aftenen"
-            },
-            "credit": ""
-          },
+          
           {
             "name": {
               "en": "Bar Bar Restaurant & Pizzeria",
