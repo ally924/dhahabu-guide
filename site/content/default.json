@@ -45,7 +45,7 @@
       "it": "Benvenuti nel nostro tranquillo complesso residenziale. Vi preghiamo di rispettare la quiete e la privacy dei vicini. Soggiornando qui, accettate queste regole.",
       "de": "Willkommen in unserer ruhigen Wohnanlage. Bitte respektieren Sie die Ruhe und Privatsphäre Ihrer Nachbarn. Mit Ihrem Aufenthalt erklären Sie sich mit diesen Regeln einverstanden.",
       "fr": "Bienvenue dans notre résidence calme. Merci de respecter la tranquillité et l'intimité de vos voisins. En séjournant ici, vous acceptez ces règles.",
-      "nl": "Welkom op ons rustige woonterrein. Respecteer de rust en privacy van uw buren. Door hier te verblijven gaat u akkoord met deze regels.",
+      "nl": "Welkom op ons ontspannen vakantie verblijf. Respecteer de rust en privacy van uw buren. Door hier te verblijven gaat u akkoord met deze regels.",
       "ar": "مرحباً بكم في مجمّعنا السكني الهادئ. يُرجى احترام هدوء جيرانكم وخصوصيتهم. بإقامتكم هنا، فإنكم توافقون على هذه القواعد.",
       "da": "Velkommen til vores rolige boligområde. Respekter venligst naboernes ro og privatliv. Ved at bo her accepterer I disse regler."
     },
@@ -66,7 +66,7 @@
         "it": "Visitatori e animali domestici richiedono l'approvazione dell'host",
         "de": "Besucher und Haustiere benötigen die Zustimmung des Gastgebers",
         "fr": "Les visiteurs et les animaux doivent être approuvés par l'hôte",
-        "nl": "Bezoekers en huisdieren alleen met toestemming van de gastheer",
+        "nl": "Bezoekers en huisdieren zijn alleen  toegestaan an toestemming van uw host",
         "ar": "يحتاج الزوار والحيوانات الأليفة إلى موافقة المضيف",
         "da": "Besøgende og kæledyr kræver værtens godkendelse"
       },
@@ -76,7 +76,7 @@
         "it": "Nessun bagnino in piscina. I minori di 18 anni devono essere sorvegliati da un adulto",
         "de": "Kein Bademeister am Pool. Unter 18-Jährige brauchen die Aufsicht eines Erwachsenen",
         "fr": "Pas de maître-nageur à la piscine. Les moins de 18 ans doivent être surveillés par un adulte",
-        "nl": "Geen badmeester bij het zwembad. Kinderen onder 18 jaar onder toezicht van een volwassene",
+        "nl": " Er is geen badmeester bij het zwembad. Kinderen onder 18 jaar onder toezicht van een volwassene",
         "ar": "لا يوجد منقذ في المسبح. يحتاج من هم دون 18 عاماً إلى إشراف شخص بالغ",
         "da": "Ingen livredder ved poolen. Personer under 18 år skal være under opsyn af en voksen"
       },
@@ -788,16 +788,6 @@
     }
   ],
   "wifi": {
-    "intro": {
-      "en": "Each house has its own Wi-Fi, because the houses belong to different owners.",
-      "sw": "Kila nyumba ina Wi-Fi yake, kwa sababu nyumba zina wamiliki tofauti.",
-      "it": "Ogni casa ha il proprio Wi-Fi, perché le case appartengono a proprietari diversi.",
-      "de": "Jedes Haus hat sein eigenes WLAN, da die Häuser verschiedenen Eigentümern gehören.",
-      "fr": "Chaque maison a son propre Wi-Fi, car les maisons appartiennent à des propriétaires différents.",
-      "nl": "Elk huis heeft eigen wifi, omdat de huizen verschillende eigenaren hebben.",
-      "ar": "لكل منزل شبكة واي فاي خاصة به، لأن المنازل تعود لملّاك مختلفين.",
-      "da": "Hvert hus har sit eget Wi-Fi, fordi husene har forskellige ejere."
-    },
     "sections": [
       {
         "items": [
@@ -969,14 +959,14 @@
       {
         "items": [
           {
-            "en": "Arrange late check-out with your host and advise the guest guardian",
-            "sw": "Panga kuondoka kuchelewa na mwenyeji wako, na umjulishe msimamizi wa wageni (guest guardian)",
-            "it": "Concordate un check-out posticipato con l'host e avvisate il guest guardian",
-            "de": "Späteren Check-out bitte mit Ihrem Gastgeber vereinbaren und den Guest Guardian informieren",
-            "fr": "Convenez d'un départ tardif avec votre hôte et prévenez le guest guardian",
-            "nl": "Spreek laat uitchecken af met uw gastheer en laat het de guest guardian weten",
+            "en": "Arrange late check-out with your host ",
+            "sw": "Panga kuondoka kuchelewa na mwenyeji wako",
+            "it": "Concordate un check-out posticipato con l'host ",
+            "de": "Späteren Check-out bitte mit Ihrem Gastgeber vereinbaren ",
+            "fr": "Convenez d'un départ tardif avec votre hôte ",
+            "nl": "Spreek laat uitchecken af met uw gastheer e",
             "ar": "رتّب المغادرة المتأخرة مع مضيفك وأبلغ مسؤول الضيوف",
-            "da": "Aftal sen udtjekning med jeres vært og giv guest guardian besked"
+            "da": "Aftal sen udtjekning med jeres vært"
           }
         ]
       },
@@ -1012,26 +1002,7 @@
             "ar": "أطفئ جميع الأضواء والمراوح والمكيّفات والأجهزة",
             "da": "Sluk alt lys, ventilatorer, aircondition og apparater"
           },
-          {
-            "en": "Turn off the taps and close all windows",
-            "sw": "Funga mabomba na madirisha yote",
-            "it": "Chiudete i rubinetti e tutte le finestre",
-            "de": "Drehen Sie die Wasserhähne zu und schließen Sie alle Fenster",
-            "fr": "Fermez les robinets et toutes les fenêtres",
-            "nl": "Draai de kranen dicht en sluit alle ramen",
-            "ar": "أغلق الصنابير وجميع النوافذ",
-            "da": "Luk for vandhanerne og luk alle vinduer"
-          },
-          {
-            "en": "Put rubbish in the designated collection areas, with plastic, glass, aluminium and paper separated",
-            "sw": "Weka taka kwenye maeneo maalum ya kukusanyia, plastiki, kioo, alumini na karatasi zikiwa zimetenganishwa",
-            "it": "Portate i rifiuti nelle aree di raccolta designate, separando plastica, vetro, alluminio e carta",
-            "de": "Bringen Sie den Abfall getrennt nach Plastik, Glas, Aluminium und Papier zu den Sammelstellen",
-            "fr": "Déposez les déchets aux points de collecte prévus, en triant plastique, verre, aluminium et papier",
-            "nl": "Breng het afval naar de aangewezen inzamelplaatsen, met plastic, glas, aluminium en papier gescheiden",
-            "ar": "ضع النفايات في أماكن الجمع المخصصة، مع فصل البلاستيك والزجاج والألمنيوم والورق",
-            "da": "Læg affaldet ved de anviste opsamlingssteder, sorteret i plast, glas, aluminium og papir"
-          },
+          
           {
             "en": "Empty the fridge of your food",
             "sw": "Toa vyakula vyako vyote kwenye friji",
