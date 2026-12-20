@@ -4,9 +4,9 @@
      saved copy is used when offline. So offline guests get host updates as soon as
      they reconnect.
    Bump VERSION whenever app files change so phones pick up the new shell. */
-const VERSION = 'guide-v38';
+const VERSION = 'guide-v41';
 const SHELL = [
-  './', './index.html', './manifest.webmanifest',
+  './', './manifest.webmanifest',
   './css/style.css', './js/app.js', './js/i18n.js',
   './content/default.json',
   './img/beach-pattern.svg', './img/welcome-beach.jpg', './img/icon.svg', './img/icon-180.png', './img/icon-192.png', './img/icon-512.png',
@@ -61,7 +61,7 @@ self.addEventListener('fetch', e => {
   const url = new URL(req.url);
   if (url.origin !== location.origin) return;
   if (url.pathname.includes('/admin')) return;                 // host editing is never cached
-  if (req.mode === 'navigate') e.respondWith(networkFirst(req, './index.html'));
+  if (req.mode === 'navigate') e.respondWith(networkFirst(req, './'));
   else if (isContent(url)) e.respondWith(networkFirst(req));
   else e.respondWith(staleWhileRevalidate(req));
 });
